@@ -1,0 +1,81 @@
+# Version history and migration
+
+## Current release identity
+
+- Mod ID and save owner: `DRAMALESS_SHAPE`
+- Current manifest version: 2.7.0
+- Current engine target: Gen1Recomp v0.3.60, commit `2f720e6d191e67766a3cd951406f0766ef3d7917`
+- Last accepted Windows engine: Gen1Recomp v0.3.60
+- Practical minimum for the complete follower integration: v0.3.3
+- Mod API: 2, Pokemon Yellow
+
+The manifest keeps the historical mod ID and declares no engine version restriction. Only the accepted v0.3.60 target is tested, so use it and keep a backup.
+
+## 2.7.0 change summary
+
+This section describes the private 2.7.0 release accepted on Gen1Recomp v0.3.60.
+
+### Player systems in the release
+
+- Shared move details across learn, replace, Summary and battle surfaces.
+- Forest Ball pose/art pass and the distinct Stormbreak Ascent round.
+- Separate Adventure Prestige and Pokedex Prestige policy reviews with safe confirmations.
+- Sixteen-person Kanto Masters bracket, post-League pool, TESS and live player appearance.
+- Rare blue/red Gyarados fishing events, one-time hoods and the later Surf pond battle.
+- Surf Rush, Balloon Flight, Cycling Coast and both Forest Ball rounds for the four selected non-Pikachu partner families, including exact form/palette relief art for Cycling and Forest.
+- The partner minigame overhaul: family boards in Surf Rush, joined balloon rigs, upright and tucked Cycling riders, themed Forest fields, family Thunder Trials strikes and labels and vine, mouth or paw net grips. Mechanics are unchanged.
+- The Seafoam Ice Slide, a free downhill race against Rookie and Champion PIPLUP with Twin Tunnels, two jumps, rolling SPHEAL, crystals, drafting, two boost bars, an inside ledge and a best-run ghost. It replaces Ice Skating and keeps old skating records, prizes and settings.
+- Net Hunt and the Seafoam cups for all five families, with ordinary-slot technique lessons for Bulbasaur, Charmander, Squirtle and Eevee. Pikachu keeps its extra fifth THUNDER WAVE.
+- Full-cowl blue/red Gyarados hoods and rebuilt fishing targets with broad colored bodies, cream bellies and pale shed-skin escapes.
+- Forest round-two unlock/reward text, uncapped Expert Cap scoring, HM field-license descriptions and complete ruleset-aware move information.
+- Costume, outfit and save-ownership hardening.
+- Per-save shiny odds from Oak's Lab and the permanent Bag-toggleable SHINY CHARM for catching all 150 Kanto species. Mew remains optional.
+- Compatibility adaptations for Gen1Recomp v0.3.60.
+
+### Native acceptance and remaining evidence
+
+- The v0.3.60 WF run accepted all 47 native scenario receipts, all 795 required captures and the package and rollback workflow.
+- The guide uses 39 of the accepted, individually reviewed v0.3.60 captures. See Screenshots.
+- A native two-stage run (UM-10) loaded a 2.6.11 save made on Gen1Recomp v0.2.59 in 2.7.0 on v0.3.60 through Continue. Partner, Pokemon, items, records, costumes, outfits, tournament and both prestige ranks matched, the Ice Slide prize was added once and a save and reload changed nothing more.
+
+## Migration from 2.6.11 to 2.7.0
+
+1. Save normally in the old installation.
+2. Close Gen1Recomp completely.
+3. Copy `options.lua` and the entire `saves` folder to a dated backup, along
+   with any `save_yellow.lua`, `.tmp` or `.bak` file beside them. The
+   shipped fused Windows build stores them under `%APPDATA%\pokemon-love2d`;
+   developer `love .` runs use `%APPDATA%\LOVE\pokemon-love2d`.
+4. Install the new Kanto Adventure folder without changing its `DRAMALESS_SHAPE` ID.
+5. Use the release's stated Gen1Recomp version. For this development line, that target is v0.3.60.
+6. Launch the same Yellow profile and choose the same slot.
+7. Check the partner, party/boxes, Day Care, items, activity records, costumes, outfits, tournament and both prestige ranks.
+8. Save and reload once. Keep the backup until another successful session.
+
+Do not use `Cartridge save (.sav)` for Kanto Adventure progress. It drops mod data. `Original save (.lua)` preserves one slot on v0.3.60. After 2.7.0 the Start menu's SAVE row can make and load that same file with EXPORT SAVE and IMPORT SAVE. See [Save, export and import](world-features.md#save-export-and-import). The whole-profile copy is safer for an update because it also carries all slots, labels, backups and options.
+
+## Save behavior across the update
+
+The update uses additive records and retained historical keys. Supported old records migrate in place. Unknown newer or unresolved partner records are opaque to costume interpretation: load writes no costume restore, audit or marker and stored costume bits remain locked. Their other activity fields stay in the real ledger, so accepted activity actions can update their own greetings, notices, records, runs and tiers normally. When the modern cosmetic ledger is absent or contains only Gyarados hood keys, Surfboard and Balloons migrate independently from per-save evidence in settled mode records or final tiers. Hood keys neither prove nor block those looks and their values stay unchanged. A ledger with any other cosmetic key stays authoritative. A non-awarding write keeps an absent table absent. A later readable award restores existing evidence before adding the new look. Raw scores are imported through the ordinary activity authority and capability checks. Shared Surf prizes, the Light Ball, BIG KAHUNA title and Balloon medals are not direct ownership evidence. The profile-wide selected-style option is only a request and never proves slot ownership. Previously option-granted ledgers are audited once, unsupported looks are removed and a locked selected look silently displays as Regular without changing the shared option. After load settlement the effective actor and Options row are reapplied in memory so a newly earned look appears on the current map. Gyarados hoods are never inferred or changed by this audit.
+
+A save without the new shiny-rate record imports its current historical profile setting once if it names Gen 2, Modern, Common or Frequent. Those become 1/8192, 1/4096, 1/1024 or 1/512. Missing, OFF and removed debug settings become 1/8192. The imported value then belongs to that save. Existing Charm receipts do not depend on the current Pokedex after either prestige mode.
+
+No update should automatically begin prestige, award an activity tier, unlock a costume, change an outfit or activate a GameShark code. One-time rewards remain tied to their durable receipt or ledger.
+
+The same-engine v0.3.60 write/reload contract and the 2.6.11 on v0.2.59 to 2.7.0 on v0.3.60 update are natively accepted. Restore the pre-update backup if a newer slot behaves incorrectly and do not save it with an older mod build.
+
+## Historical highlights
+
+- **2.6.11:** unified development baseline for partner expansion and current feature lanes.
+- **2.6.6:** independent Pokedex Prestige and post-League 150-species reacquisition support.
+- **2.6.5:** rare-item retention policy for Adventure Prestige.
+- **2.6.4:** persistent Vermilion harbor and Mew truck/roaming behavior.
+- **2.6.3:** tournament player identity, outfits and separate Red opponent.
+- **2.6.2:** compact battle presentation and Gen V-style egg opening.
+- **2.6.1:** authored one-time Adventure Settings setup.
+
+These highlights are not a substitute for the full component history. They identify player-visible migration boundaries only.
+
+## Rollback
+
+A slot saved by a newer build is not guaranteed to work in an older build. Close the engine and restore the complete dated backup of `options.lua`, `saves` and any root `save_yellow.lua` files. Gen1Recomp also keeps `.tmp` and `.bak` siblings for individual slot recovery. See [TRANSFER.md](moving-saves.md) for the exact procedure.

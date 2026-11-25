@@ -1,0 +1,84 @@
+# Kanto Adventure player guide
+
+Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
+
+This guide covers the 2.7.0 release. Gen1Recomp v0.3.60 is the current target and the accepted last tested Windows engine. Read [Version history and migration](versions.md) before you move a save.
+
+Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
+
+![The opening bedroom in Kanto Adventure's colored voxel presentation, with the trainer at the blue PC](screenshots/presentation-bedroom.png)
+
+## What Kanto Adventure changes
+
+- **Your partner.** Oak offers Pikachu, Eevee, Bulbasaur, Charmander or Squirtle. Your choice follows you, grows through activities and can wear earned looks.
+- **Activities.** Cycling Coast, Classic Surf, Surf Rush, Balloon Flight, two Forest Ball courses, Thunder Trials, Net Hunt, the Seafoam Ice Slide, two Seafoam cups and Pallet Pond fishing.
+- **Long-term goals.** Bottle Caps, independent DVs, 21 species specialists, CUT+, trainer and Gym rematches, Officer Jenny's patrol, the Rocket quota and the Kanto Masters tournament.
+- **The world.** A Day Care Nursery with eggs, Abra fast travel, Bill's PC rescue flight, 21 Code Discs, the Mew truck, a Ho-Oh flyover and post-League collection help.
+- **Two prestige paths.** Adventure Prestige restarts the story with a chosen team. Pokedex Prestige restarts only the collection.
+- **Presentation.** Voxel maps, Modern or Classic menus, full move details, Gen 3-style storage, a sorted Bag, running and shiny rendering in one switch.
+
+## How this guide labels changes
+
+Each section carries one of these labels.
+
+| Label | Meaning |
+| --- | --- |
+| **[Yellow]** | Original Pokemon Yellow behavior that Kanto Adventure keeps. |
+| **[Legacy-inspired]** | A specific value or design reference taken from Pokemon Yellow Legacy and credited where it is used. The full Yellow Legacy balance patch is not installed. |
+| **[Kanto Adventure]** | A system created or substantially expanded for this project. |
+
+## Design philosophy
+
+1. **Keep the original story.** You can still follow Yellow's towns, Gyms, rival, Team Rocket, S.S. Anne, Safari Zone, Elite Four and Champion in order.
+2. **Make additions feel native.** New hosts stand in existing routes and buildings or in rooms joined to them. In-world characters explain each feature and progress saves with the ordinary adventure.
+3. **Keep upgrades optional.** Activities, specialists, opponent upgrades, rematches, Code Discs, prestige and most presentation settings are opt-in. Saying no is always safe.
+4. **Give the adventure its own identity.** Partner families, minigames, the Nursery, Kanto Masters, the Rocket quota, Abra travel and the two prestige paths join into one long adventure. The mod does not rebalance every Pokemon.
+5. **Protect saves and one-time rewards.** A failed save does not take a fee or repeat a reward. A partner record from a newer version stays untouched until a version that understands it loads the save.
+
+## Getting started
+
+1. At Oak's Lab, pick up the Poke Ball and choose your partner from **CHOOSE YOUR PARTNER**. See [Partners, costumes and outfits](appearance.md).
+2. Open Options and look at **ADVENTURE SETTINGS**. It applies the authored look once and then keeps your own choices. See [Storage, Bag and presentation](world-features.md#storage-bag-and-presentation).
+3. Play each desk game once at its own host. After that it also appears at the other activity desks.
+4. Keep your partner in the party. Most activities and both prestige modes need it there.
+
+![Options with seven visible rows and their values](screenshots/options-menu.png)
+
+## Where things are
+
+| Place | What you find |
+| --- | --- |
+| Pallet Town | Oak's Lab: partner choice, SHINY ODDS scientist, Abra pad, Oak rematches and Adventure Prestige. Outside: Pallet Pond fishing and the Gyarados pond event. |
+| Viridian Forest | Forest Ball at the south gate, Net Hunt and the Flower Spray gardener through the signed east exit |
+| Pewter City | Leaf (Pikachu's Double Kick and stat lesson) and two other specialists |
+| Vermilion City | Officer Jenny's patrol, CUT+ captain after the S.S. Anne sails, Mew truck at the harbor |
+| Route 5 | Day Care Nursery and its Abra pad |
+| Route 12 gatehouse | Balloon Flight |
+| Route 16 and Route 18 gatehouses | Cycling Coast |
+| Summer Beach House | Classic Surf, Surf Rush and the shared surf prizes |
+| Seafoam Islands | Seafoam Race Desk: Ice Slide, boat cup and kart cup |
+| Rocket Hideout B1F | Rocket quota, after hideout Giovanni |
+| Bill's house | Bill's PC rescue flight, Code Disc decoding and CERULEAN CIRCUIT |
+| Celadon Mansion 3F | Pokedex Prestige with the game designer |
+| Saffron Fighting Dojo | Kanto Masters entrance, after you become Champion |
+| Victory Road Center | Thunder Trials, healing, Fly landing and an Abra pad |
+
+## Chapters
+
+- [Activities and rewards](activities.md): every minigame, its controls, rewards and partner looks.
+- [Progression, specialists, rematches and prestige](progression.md): Bottle Caps, specialists, CUT+, rematches, Kanto Masters and both prestige modes.
+- [Nursery, travel, Bill and world additions](world-features.md): breeding, Abra travel, field moves, Bill, Code Discs, world events and [saving, exporting and importing a save](world-features.md#save-export-and-import).
+- [Partners, costumes and outfits](appearance.md): choosing a partner, evolution, looks, shiny odds and uniforms.
+- [Version history and migration](versions.md): the 2.7.0 change summary and safe update steps.
+
+Reference pages: [partner parity matrix](partners.md), [move information](moves.md), [Code Disc locations (spoilers)](code-discs.md) and [progress transfer](moving-saves.md).
+
+## Yellow Legacy acknowledgement
+
+Kanto Adventure owes a real debt to [Pokemon Yellow Legacy](https://github.com/cRz-Shadows/Pokemon_Yellow_Legacy). Its goal of improving Yellow with hindsight while keeping the original feel shaped this project. Its clear documentation is the model for this guide.
+
+Credit for Yellow Legacy's direction and development goes to Patrick Smith, known as [TheSmithPlays](https://www.youtube.com/@TheSmithPlays), [cRz Shadows](https://github.com/cRz-Shadows), Weebra, the playtesting team and the other contributors listed by the upstream project. The complete list is in the [pinned Yellow Legacy README and credits](https://github.com/cRz-Shadows/Pokemon_Yellow_Legacy/blob/15169d137e2ef778e8765f7f3381acc4093dc169/README.md). Kanto Adventure's own credits are in [CREDITS.md](credits.md).
+
+Kanto Adventure uses two specific Yellow Legacy references, both from revision `15169d137e2ef778e8765f7f3381acc4093dc169`. The optional [species specialists](progression.md#species-specialists) use its base-stat targets and [CUT+](progression.md#cut-lesson) uses its move-table values. Each is credited in place.
+
+Kanto Adventure is a separate personal project. It was not made by and is not endorsed by the Yellow Legacy team. This attribution does not grant a license to redistribute either project.

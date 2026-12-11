@@ -1,19 +1,25 @@
 # Version history and migration
 
-## Current release identity
+## Updating to 2.8.0
 
-- Mod ID and save owner: `DRAMALESS_SHAPE`
-- Current manifest version: 2.7.0
-- Current engine target: Gen1Recomp v0.3.60, commit `2f720e6d191e67766a3cd951406f0766ef3d7917`
-- Last accepted Windows engine: Gen1Recomp v0.3.60
-- Practical minimum for the complete follower integration: v0.3.3
-- Mod API: 2, Pokemon Yellow
+Download [Kanto Adventure 2.8.0 and Gen1Recomp v0.4.10 for Windows](../README.md#download). The mod still uses `DRAMALESS_SHAPE` as its ID and save owner.
 
-The manifest keeps the historical mod ID and declares no engine version restriction. Only the accepted v0.3.60 target is tested, so use it and keep a backup.
+1. Close the game. [Back up the whole profile](moving-saves.md), including all slots and options. A cartridge export alone loses mod progress.
+2. Use **Mods → Import mod .zip** to select **Kanto-Adventure-2.8.0.zip**. Players on 2.7.0 and earlier test builds of 2.8.0 need this step once.
+3. Enable Kanto Adventure for Yellow. Restart when prompted. Check the version and your progress before saving. If you go back, restore the matching profile backup as well as the old mod and engine.
+4. For future releases, use **Mods → Check for updates**.
+
+## 2.8.0 highlights
+
+- [Thunder Trials](activities.md#thunder-trials) is now an endless survival game at the Victory Road Center. Each of the five partner families can play it and Classic Surf.
+- Follow the Woodland Village trail to the Pikachu gathering. Look for the callout at the end of the trail.
+- Adventure Prestige lets you keep your partner or choose a new one. The update adds new encounters, refines paths and terrain, and fixes the first Rocket Quota throw.
+
+Windows checks covered selected gameplay, installation, save migration and startup. A complete manual playthrough, macOS and linked multiplayer remain unverified.
 
 ## 2.7.0 change summary
 
-This section describes the private 2.7.0 release accepted on Gen1Recomp v0.3.60.
+This section describes the 2.7.0 release accepted on Gen1Recomp v0.3.60.
 
 ### Player systems in the release
 
@@ -47,7 +53,7 @@ This section describes the private 2.7.0 release accepted on Gen1Recomp v0.3.60.
    shipped fused Windows build stores them under `%APPDATA%\pokemon-love2d`;
    developer `love .` runs use `%APPDATA%\LOVE\pokemon-love2d`.
 4. Install the new Kanto Adventure folder without changing its `DRAMALESS_SHAPE` ID.
-5. Use the release's stated Gen1Recomp version. For this development line, that target is v0.3.60.
+5. Use the release's stated Gen1Recomp version. For 2.7.0, use v0.3.60.
 6. Launch the same Yellow profile and choose the same slot.
 7. Check the partner, party/boxes, Day Care, items, activity records, costumes, outfits, tournament and both prestige ranks.
 8. Save and reload once. Keep the backup until another successful session.

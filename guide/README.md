@@ -2,7 +2,7 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-This guide covers the 2.7.0 release. Gen1Recomp v0.3.60 is the current target and the accepted last tested Windows engine. Read [Version history and migration](versions.md) before you move a save.
+Use [Kanto Adventure 2.8.0](../README.md#download) with Gen1Recomp v0.4.10 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
@@ -38,7 +38,7 @@ Each section carries one of these labels.
 ## Getting started
 
 1. At Oak's Lab, pick up the Poke Ball and choose your partner from **CHOOSE YOUR PARTNER**. See [Partners, costumes and outfits](appearance.md).
-2. Open Options and look at **ADVENTURE SETTINGS**. It applies the authored look once and then keeps your own choices. See [Storage, Bag and presentation](world-features.md#storage-bag-and-presentation).
+2. Open **Options → Adventure**. It applies the authored look once and then keeps your own choices. See [Storage, Bag and presentation](world-features.md#storage-bag-and-presentation).
 3. Play each desk game once at its own host. After that it also appears at the other activity desks.
 4. Keep your partner in the party. Most activities and both prestige modes need it there.
 
@@ -48,6 +48,7 @@ Each section carries one of these labels.
 
 | Place | What you find |
 | --- | --- |
+| Woodland Village | Follow the dirt trail east to the Pikachu grove. |
 | Pallet Town | Oak's Lab: partner choice, SHINY ODDS scientist, Abra pad, Oak rematches and Adventure Prestige. Outside: Pallet Pond fishing and the Gyarados pond event. |
 | Viridian Forest | Forest Ball at the south gate, Net Hunt and the Flower Spray gardener through the signed east exit |
 | Pewter City | Leaf (Pikachu's Double Kick and stat lesson) and two other specialists |
@@ -61,7 +62,7 @@ Each section carries one of these labels.
 | Bill's house | Bill's PC rescue flight, Code Disc decoding and CERULEAN CIRCUIT |
 | Celadon Mansion 3F | Pokedex Prestige with the game designer |
 | Saffron Fighting Dojo | Kanto Masters entrance, after you become Champion |
-| Victory Road Center | Thunder Trials, healing, Fly landing and an Abra pad |
+| Victory Road Center | [Thunder Trials survival run](activities.md#thunder-trials), healing, Fly landing and an Abra pad |
 
 ## Chapters
 
@@ -69,7 +70,7 @@ Each section carries one of these labels.
 - [Progression, specialists, rematches and prestige](progression.md): Bottle Caps, specialists, CUT+, rematches, Kanto Masters and both prestige modes.
 - [Nursery, travel, Bill and world additions](world-features.md): breeding, Abra travel, field moves, Bill, Code Discs, world events and [saving, exporting and importing a save](world-features.md#save-export-and-import).
 - [Partners, costumes and outfits](appearance.md): choosing a partner, evolution, looks, shiny odds and uniforms.
-- [Version history and migration](versions.md): the 2.7.0 change summary and safe update steps.
+- [Version history and migration](versions.md): release notes and safe update steps.
 
 Reference pages: [partner parity matrix](partners.md), [move information](moves.md), [Code Disc locations (spoilers)](code-discs.md) and [progress transfer](moving-saves.md).
 

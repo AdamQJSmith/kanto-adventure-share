@@ -6,9 +6,9 @@
 
 Cycling Coast, surfing, Balloon Flight, Forest Ball and Thunder Trials share one desk list. Play a game once at its own host to discover it. Talking to the host is not enough. After that it appears in the shared list at all five desks: the Route 16 and Route 18 gatehouses, the Route 12 booth, the Viridian Forest south gate and the Victory Road Center. Choose **OTHER GAMES** at a desk to open the list. It is titled **PIKACHU ACTIVITIES** or **PARTNER ACTIVITIES** and the local game always stays first. The Surfin' Dude adds only Balloon Flight to his own menu. Net Hunt, the Seafoam Race Desk and Pallet Pond keep their own menus.
 
-The minigames are free, repeatable and never touch your party's HP. Hearts, shields and upgrades inside a game stay inside that game. Fishing charges a fee, while Officer Jenny's patrol and the Rocket quota use real battles.
+The minigames are free, repeatable and never touch your party's HP. Hearts, HP bars, shields and upgrades inside a game stay inside that game. Fishing charges a fee, while Officer Jenny's patrol and the Rocket quota use real battles.
 
-Permanent rewards save with the normal slot and survive Adventure Prestige. These are partner stat tiers, earned looks, technique lessons, best records and discovery.
+Permanent rewards save with the normal slot and survive Adventure Prestige. These are partner stat tiers, earned looks, technique milestones, best records and discovery. Keeping the partner applies them to its reset form. Picking a new partner applies the shared tiers, looks and equivalent milestones only after Oak's exact gift is bound. Individual DVs and current moves are never copied to the gift. Prestige still gives every retained Pokemon fresh level-5 moves, while saved lesson history remains recorded.
 
 **Expert Bottle Caps.** After your first full League clear, an expert result pays one Bottle Cap each time. The attempt has to reach its natural finish. Retiring, quitting or retrying pays no expert Cap. The target for each desk game is under **RECORD / REWARDS** at those five desks and in the table below. The fisher lists it under **EXPERT CAP TARGET**, the Rocket grunt under **PROGRESS / PRIZES** and Officer Jenny in her rules.
 
@@ -17,18 +17,18 @@ Permanent rewards save with the normal slot and survive Adventure Prestige. Thes
 | Activity | Where | Who can play | Permanent milestones | Expert Cap |
 | --- | --- | --- | --- | --- |
 | [Cycling Coast](#cycling-coast) | Route 16 or Route 18 gatehouse | Any partner. No Bicycle needed. | 210 seconds: Speed tier 1. 166 seconds: Speed tier 2. | Finish in 166 seconds or less. |
-| [Classic Surf](#classic-surf-and-surf-rush) | Summer Beach House | Your starter Pikachu or any Pikachu that knows Surf | 2,500: HP tier 1. 4,000: Surfboard look. 5,800: HP tier 2. | 5,800 points at the natural end. |
+| [Classic Surf](#classic-surf-and-surf-rush) | Summer Beach House | Your designated partner or a party Pikachu that knows Surf | 2,500: HP tier 1. 4,000: Surfboard look. 5,800: HP tier 2. | 5,800 points at the natural end. |
 | [Surf Rush](#classic-surf-and-surf-rush) | Summer Beach House | Any partner | 4,000: HP tier 1. 7,000: Surfboard look. 12,000: HP tier 2. | 12,000 points at the natural end. |
 | [Balloon Flight](#balloon-flight) | Route 12 gatehouse 1F | Any partner | 10 gates: Defense tier 1. 20: Balloons look. 40: Defense tier 2. | 40 gates, ending in a crash. |
 | [Forest Ball](#forest-ball) | Viridian Forest south gate | Any partner | 2,800 in Sunlit Canopy: Special tier 1 and Stormbreak Ascent. 4,800 in Stormbreak: Special tier 2. | Clear either round with 4,800 or more. |
-| [Thunder Trials](#thunder-trials) | Victory Road Center by the Route 23 cave | Any partner | 2,500: Attack tier 1. 18,000: Attack tier 2. | 18,000 points, with the run ending in a normal defeat. |
+| [Thunder Trials](#thunder-trials) | Victory Road Center by the Route 23 cave | Any partner | 2,500: Attack tier 1. 18,000: Attack tier 2. | 18,000 points in a run that ends when your partner faints. |
 | [Net Hunt](#net-hunt) | Woodland Village, through the signed east exit of Viridian Forest | Any partner. Pikachu can also play while boxed. | 1,500 points: the partner's catch-assist move. | None |
 | [Ice Slide](#seafoam-ice-slide) | Seafoam Race Desk in the Seafoam grotto | Any partner | Beat Rookie Piplup, then Champion Piplup, for two technique prizes. | None |
 | [Seafoam cups](#seafoam-boat-and-kart-cups) | Seafoam Race Desk | Any partner | First place earns the same two technique prizes. | None |
 | [Pallet Pond fishing](#pallet-pond-fishing) | The fisher at Pallet Pond | Anyone. Pay the shown fee. | Money, records, an early Squirtle and two Gyarados hoods. | Land a large, giant or golden Magikarp. |
 | [Officer Jenny's patrol](#officer-jennys-patrol) | Vermilion City, after her Squirtle event | Your team | Streak prizes. 3 wins: Police uniform. | 5 or more wins, then a normal defeat. |
 | [Rocket quota](#rocket-quota) | Rocket Hideout B1F, after hideout Giovanni | Your team | 3, 8, 15 and 25 submissions. 15: Rocket uniform. | 25 submissions pays one Cap. |
-| [Bill flight](#bill-flight) | Bill's PC, after his original story | A Pikachu in the party | First rescue: NO BATTLES Code Disc. Later arcade high scores. | None |
+| [Bill flight](#bill-flight) | Bill's PC, after his original story | Your designated partner in the party | First rescue: NO BATTLES Code Disc. Later arcade high scores. | None |
 
 "Any partner" means your trusted designated partner from the Pikachu, Bulbasaur, Charmander, Squirtle or Eevee family, in your party. See [Partners, costumes and outfits](appearance.md).
 
@@ -68,13 +68,15 @@ Check your tiers at any of the five desks under **OTHER GAMES**, then **PARTNER 
 
 [Kanto Adventure] In 2.7.0 every non-Pikachu form got its own art in each minigame, in its exact normal or shiny colors. The art changes how the partner looks. Hitboxes, scoring and timing are the same for everyone. Pikachu keeps its original art wherever a game already had one.
 
+Thunder Trials is the exception. Since 2.8.0 each family fights with its own moves there. See [Thunder Trials](#thunder-trials).
+
 | Activity | Bulbasaur family | Charmander family | Squirtle family | Eevee family |
 | --- | --- | --- | --- | --- |
 | Surf Rush | Green board | Orange board | Blue board | Cream board for Eevee, yellow for Jolteon, cyan for Vaporeon and red for Flareon |
 | Balloon Flight | Hangs from vines with a leaf puff | Strings and an ember puff | Strings and a water puff | Strings with a star, spark, water or ember puff |
 | Cycling Coast | LEAF RUSH and LEAF SHIELD | FLAME RUSH and FLAME SHIELD | AQUA JET and BUBBLE SHIELD | QUICK ATTACK with SWIFT, ELECTRIC, BUBBLE or FLAME SHIELD |
 | Forest Ball | Leaf field | Fire field | Water field | Normal, electric, water or fire field |
-| Thunder Trials | VINE CHAIN | EMBER CHAIN | WAVE CHAIN | STAR CHAIN, CHAIN LIGHTNING, WAVE CHAIN or EMBER CHAIN |
+| Thunder Trials | SOLARBEAM signature | FIRE SPIN signature | HYDRO PUMP signature | SWIFT signature for Eevee, THUNDER for Jolteon, HYDRO PUMP for Vaporeon and FIRE SPIN for Flareon |
 | Net Hunt | Holds the net with a vine | Holds it with a paw | Holds it with a paw | Holds it in its mouth |
 | Ice Slide | LEAF RUSH | FLAME RUSH | AQUA JET | QUICK ATTACK |
 
@@ -117,7 +119,7 @@ Talk to the Surfin' Dude in the Summer Beach House. **PIKACHU'S BEACH** offers C
 
 ![The beach menu listing Classic Surf, Surf Rush, Balloon Flight, Surf Prizes and Leave](screenshots/beach-house-menu.png)
 
-**Classic Surf** [Yellow] is Yellow's own surfing game and stays Pikachu's alone. Your starter Pikachu can play even without Surf. Any other Pikachu in the party has to know Surf. Pikachu rides and jumps from crests by itself. Spin with Left / Right in the air for trick points, then match the slope to land. Leftover stamina adds points. A confirms results.
+**Classic Surf** [Yellow] uses your current partner when it is in your party. All five partner families can play without learning Surf. If another Pikachu in the party knows Surf, **SURF WITH PIKACHU** lets it ride as a guest. Guest scores count at the beach and stay separate from your partner's personal record. Your rider jumps from crests automatically. Spin with Left / Right for trick points, then match the slope to land. Leftover stamina adds points. A confirms results.
 
 ![Pikachu riding a wave in Classic Surf with the island progress bar and 5581 HP along the bottom](screenshots/classic-surf-run.png)
 
@@ -134,7 +136,7 @@ Classic Surf settles its record, HP tiers, Surfboard look, expert Cap and shared
 
 Dodge rocks by changing lanes. Each gold token is worth 25 points and each meter 2 points. Three wipeouts end the run. The run's hearts are separate from your party's HP.
 
-Both modes share one prize ladder. A prize can come from either mode but pays only once.
+Both modes share one prize ladder. A prize can come from either mode but pays only once. The 6,000-point result is one permanent receipt for the save. If it already paid a Light Ball, later partners do not receive a vitamin. If it already paid a family vitamin, choosing Pikachu later does not add a Light Ball. The prize menu continues to show the result that was actually received.
 
 | Best score | Prize |
 | --- | --- |
@@ -196,25 +198,85 @@ Pikachu makes its own lightning ball. Other partners stay upright inside a rotat
 
 ## Thunder Trials
 
-Thunder Trials is an arena brawl at the Victory Road Center beside the Route 23 cave entrance.
+**Category:** [Kanto Adventure]. New in 2.8.0. It replaces the 2.7.0 arena brawl for every partner, Pikachu included.
+
+Thunder Trials is an endless survival run on ROUTE 23 PLATEAU, an open field under the Victory Road cliffs. Talk to the trial host in the Victory Road Center beside the Route 23 cave entrance and choose **PLAY**. Runs are free. Your party's HP, items and money are never used and the run's moves are not taught to your partner.
 
 | Control | Action |
 | --- | --- |
-| Arrows | Move |
-| A | Attack. Every third quick hit is a finisher. |
-| B | Dash. A during a dash makes a dash strike. |
-| Start | Pause or quit |
-| Select | Explain the highlighted upgrade |
+| Arrows | Move. Your partner attacks on its own, so there is no attack button. |
+| A | Start the run on the ready screen. Take the highlighted card. |
+| Left / Right | Choose a level-up card. Up and Down work too. |
+| Select | Explain the highlighted card |
+| Start or B | Pause |
 
-Each run starts with six hearts. Red warnings show where enemies will strike, so keep moving. Swings interrupt small foes and clear nearby shots. Clearing a wave offers a choice of three run upgrades. Each can rise to rank 3 and most restore a heart. SECOND WIND restores three. Release A and B before choosing so a held button cannot pick for you. B can also pause from the upgrade menu.
+On the ready screen B goes back to the host. A button you were already holding never starts the run or picks a card.
 
-Defeats and bosses score points. A normal defeat ends and settles the run. Retrying or returning early pays no expert Cap.
+On the large display, look for the gold arrow above your partner. Trees and rocks fade as you pass behind them. The lower right shows the next captain or boss countdown and the pressure meter. Each bar marks a minute, up to ten. A full meter means the difficulty has stopped climbing. The run keeps going.
 
-Every partner has the same reach and combat rules. The family theme changes the strike trail, hit effects and upgrade names, from VINE CHAIN and THORN TRAIL for Grass to CHAIN LIGHTNING and LIVE WIRE for Electric.
+**The run.** Your partner starts in the middle of the field at level 1 with 120 HP and one move. Wild Pokemon walk in from every side. Your partner attacks the nearest foe in reach by itself, so your job is to keep moving. Each foe it knocks out drops bright EXP. Walk near the EXP and it flies to your partner. Your partner wears a gold outline so it stands out in the crowd. The Rocket captain and the bosses have red outlines.
 
-| Wave one | Flareon |
-| --- | --- |
-| ![Pikachu mid-swing at the center of the Thunder Trials arena on wave one with five Rattata and Raticate around it](screenshots/thunder-trials-fight.png) | ![Normal Flareon with its orange body and cream tail at the center of the Thunder Trials arena](screenshots/thunder-trials-flareon.png) |
+**HP.** The HP bar shows run HP as numbers, starting at 120 / 120. A touch from a wild Pokemon or a hit from its attack costs 20 HP, so a fresh partner can take six. A boss attack costs 40. After a hit your partner can't be hurt again for one second. Leveling up does not restore HP. The run ends when HP reaches 0.
+
+**Moves.** Your partner has three move slots. Slot 1 starts with its family's first move and level-up cards teach the moves for slots 2 and 3. Every learned move fires by itself whenever it is ready and a foe is in reach. Each rank hits harder and recharges faster, up to LV4.
+
+| Family | Slot 1 | Slot 2 | Slot 3 | Signature |
+| --- | --- | --- | --- | --- |
+| Pikachu | THUNDERSHOCK | THUNDER WAVE | SPARK | THUNDER |
+| Bulbasaur, Ivysaur and Venusaur | VINE WHIP | RAZOR LEAF | LEECH SEED | SOLARBEAM |
+| Charmander, Charmeleon and Charizard | EMBER | FLAMETHROWER | SLASH | FIRE SPIN |
+| Squirtle, Wartortle and Blastoise | WATER GUN | BUBBLE | WHIRLPOOL | HYDRO PUMP |
+| Eevee | TACKLE | QUICK ATTACK | PIN MISSILE | SWIFT |
+| Jolteon | TACKLE | QUICK ATTACK | PIN MISSILE | THUNDER |
+| Vaporeon | TACKLE | QUICK ATTACK | PIN MISSILE | HYDRO PUMP |
+| Flareon | TACKLE | QUICK ATTACK | PIN MISSILE | FIRE SPIN |
+
+Evolved and shiny forms play the same as the rest of their family. Only Eevee's evolutions change the signature.
+
+**Signature moves.** Knockouts fill the signature meter under the HP bar. A wild Pokemon adds 4%, the Rocket captain 20% and a boss 40%. At 100% the meter reads READY! and the signature fires on its own when a foe is in reach. Knockouts from the signature itself don't fill the meter.
+
+- THUNDER strikes up to three of the nearest foes. Each bolt also hits the foes right around its target.
+- SOLARBEAM and HYDRO PUMP fire a beam at the nearest foe that hits everything along it. SOLARBEAM reaches farther and HYDRO PUMP is wider.
+- FIRE SPIN and SWIFT burst around the spot where your partner stands and stay there for about 1.5 seconds. Your partner can walk out while the zone keeps working. Each foe in it takes one hit. SWIFT covers a wider area.
+
+**Level-up cards.** EXP raises the run's level. Level 2 needs 6 EXP and each level after needs 3 more, up to 90. When you level up the fight stops and three cards appear. Pick one with Left / Right and A. It lasts for this run only. If you gain more than one level at once, the next three cards follow right after.
+
+| Card | Effect | Highest rank |
+| --- | --- | --- |
+| Move card | Teaches the move for slot 2 or 3 (NEW!) or raises a move one rank | LV4 |
+| THUNDER+, SOLARBEAM+, FIRE SPIN+, HYDRO PUMP+ or SWIFT+ | 6 more signature damage and a slightly larger area per rank | 3 |
+| AGILITY | +6 walking speed per rank | 3 |
+| MAGNET | +10 EXP pickup range per rank | 3 |
+| FOCUS ENERGY | Moves recharge 4% faster per rank | 3 |
+| STURDY HEART | +20 max HP and 20 HP back | 3 |
+| POTION | Restores 40 HP, up to max HP. Offered only when your partner is hurt. | None |
+| PAY DAY | +100 points | None |
+| SURE STEP | +12 walking speed for 8 seconds | None |
+| QUICK CAST | Readies every learned move and speeds them up for 6 seconds | None |
+
+While cards are left, each offer holds one move or signature card and one boost. POTION takes the third spot when your partner is hurt. Once the move and boost cards run out, PAY DAY, SURE STEP and QUICK CAST fill the empty spots. There are no rerolls.
+
+**Foes.** Wild Pokemon arrive in packs from the edges of the field. SPEAROW, GEODUDE and ZUBAT come first. MACHOP joins at 2:00. FEAROW, GRAVELER and GOLBAT join at 5:00 and warn before they attack. A red shape on the ground shows exactly where each attack will land. FEAROW charges along a line, GRAVELER stomps around itself and GOLBAT fires a shot down its marked line. Step out of the red shape in time.
+
+**Rocket captain.** At 1:00 and every two minutes after, a Rocket captain joins the crowd. It has its own mark on the radar. It marks a lane on the ground and then strikes along it. Knock it out within 30 seconds for 250 points or it escapes with nothing.
+
+**Bosses.** At 2:00 and every two minutes after, a boss arrives. ONIX and MACHOKE take turns, ONIX first. A bar with the boss's name and HP appears at the top of the screen. ONIX switches between a rock line and a slam around itself. MACHOKE switches between a stomp and a charge. Each boss attack shows its red shape first. A boss is worth 800 points. If a boss is still on the field when the next one is due, that one is skipped.
+
+**The clock.** The crowd grows bigger, faster and tougher until 10:00. From then on the pressure holds at the 10:00 level for as long as your partner lasts. Up to 200 foes can be on the field at once, counting 198 wild Pokemon, one captain and one boss. The clock, your level and your score keep going. A run at 20:00 plays at the same pressure as one at 10:00.
+
+**Score.** Each second survived is worth 3 points. Each knockout adds that foe's points. A wild Pokemon is worth 12 to 20 points, the captain 250 and a boss 800. Knock out foes within 2.5 seconds of each other to build a combo. Every 10 in a row adds 10% to wild Pokemon's points, up to 40%. Getting hurt resets the combo.
+
+**The screen.** Your partner's panel in the top left shows its run level, the HP bar, EXP and the signature meter. The six small boxes below it light up with your boosts. The clock and ROUTE 23 PLATEAU sit at the top center. The radar in the top right covers the ground around your partner and always marks the captain and the boss. FOES under the radar counts the foes on the field and the current and best combo sit below it. The three move slots in the bottom left show each move's rank and recharge. On the native 160x144 screen a compact top bar shows HP, level, time, score, the meter, foes and combo. Three move icons sit along the bottom and a small red marker appears while a boss is on the field.
+
+**Pause.** Start or B opens TRIAL PAUSED with RESUME, HOW TO PLAY, RETRY and RETURN TO HOST. B resumes. RETRY and RETURN TO HOST ask first, because they bank the run's score and pay no expert Cap. The run also pauses when the game window loses focus.
+
+**Results.** When HP reaches 0 the field freezes on TRIAL OVER! It shows the time survived, the score, foes down, best combo, the level reached, your best score and your three moves. NEW BEST! marks a new best time or score. The ATTACK REWARDS bar marks 2,500 and 18,000. Each tier reads EARNED, NEW! or LOCKED. An expert Cap shows as +1 BOTTLE CAP. A opens RETRY and RETURN TO HOST. B goes back to the desk.
+
+**Records and rewards.** A run banks its score and time when it ends, whether your partner faints, you retry or you return to the host. Score 2,500 in one run for Attack tier 1 and 18,000 for Attack tier 2. Leaving from the ready screen banks nothing. RECORD / REWARDS at the desk lists BEST SCORE and BEST TIME, which can come from different runs. Saves from before 2.8.0 keep their best score. Their BEST TIME reads -- until the next run.
+
+After your first full League clear, a run with 18,000 or more points that ends when your partner faints pays one expert Bottle Cap. Retrying or returning to the host banks the score but pays no Cap.
+
+If your graphics driver can't draw the crowd, the host explains and the run does not start or count.
 
 ## Net Hunt
 
@@ -324,7 +386,9 @@ First place in the boat cup earns the Rookie Piplup prize. First place in the ka
 
 Every primary move has 100 accuracy and 15 PP. For the four other families, when the foe resists the primary's type, a 70-power fallback takes over only if it is strictly better against that foe. Ties keep the primary and its added effect. Pikachu's FROST BOLT takes over whenever the foe resists or blocks Electric.
 
-Non-Pikachu techniques use ordinary move slots. The ranger teaches the assist and the Seafoam desk teaches the primary under TEACH PARTNER MOVE. With four moves known, pick one to replace or cancel. HM moves and CUT+ are protected. You can relearn a lesson later. Custom partner moves are refused in link battles. The lessons survive save, load and prestige.
+Non-Pikachu techniques use ordinary move slots. The ranger teaches the assist and the Seafoam desk teaches the primary under TEACH PARTNER MOVE. With four moves known, pick one to replace or cancel. HM moves and CUT+ are protected. You can relearn a lesson later. Custom partner moves are refused in link battles.
+
+Earned technique milestones survive Adventure Prestige. If you pick a new family, the matching assist, sharpen and adaptive-primary milestones become earned for that family after the gift is bound. Visit the ranger or Seafoam desk to teach or relearn an ordinary-slot move. Prestige resets every retained Pokemon to fresh level-5 moves, and no current move is copied from the old partner to the new one.
 
 ![Tidal Surge move details: Water, Special, 95 power, 100% accuracy, 15 PP and the conditional 70-power fallback](screenshots/technique-tidal-surge.png)
 
@@ -395,7 +459,7 @@ Rewards stack. Finish under **FINISH / CLAIM** to settle. If your whole party fa
 
 **Category:** [Kanto Adventure] after Bill's [Yellow] cell-separator story.
 
-After Bill's story, leave his house and come back. Bill calls from his PC. Choose **LAUNCH PIKACHU** with a Pikachu in the party. This flight stays Pikachu's alone and is not a partner stat game.
+After Bill's story, leave his house and come back. Bill calls from his PC. Bring your designated partner and choose **LAUNCH <PARTNER>**. The ship seats that exact Pokemon with its current form and normal or shiny palette, and Bill names it over the radio. Older or unresolved saves may still use a party Pikachu as the legacy pilot. This is not a partner stat game.
 
 | Control | Action |
 | --- | --- |

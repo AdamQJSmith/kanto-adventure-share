@@ -6,18 +6,28 @@ This is a mod, not a game. You need your own English Pokemon Yellow ROM. No ROM 
 
 ## Download
 
-- [Kanto Adventure 2.7.0](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.7.0/Kanto-Adventure-2.7.0.zip) (the mod, one .zip)
-- [Gen1Recomp v0.3.60 for Windows](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.60/gen1recomp-0.3.60-windows.zip) (the engine the mod was tested on)
+- [Kanto Adventure 2.8.0](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.8.0/Kanto-Adventure-2.8.0.zip) · Mod ZIP
+- [Gen1Recomp v0.4.10 for Windows](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-windows.zip) · Engine used for the Windows checks
+
+### Updating an existing game
+
+**On 2.7.0 or an early 2.8.0 test copy?** Close the game and [back up your entire profile](guide/moving-saves.md), including the saves folder and `options.lua`. Use the Windows engine above and import the new ZIP once, starting at step 3 below. Keep your old installation until you have checked your save. The ROM and saves stay on your computer.
+
+Once you have this build, use **Mods → Check for updates** for later mod releases. The engine has its own update process.
 
 ## Install on Windows
 
-1. Unzip Gen1Recomp into its own folder and run `gen1recomp.exe`.
-2. Pick **Yellow**, press **Choose ROM** and pick your Pokemon Yellow ROM.
-3. Open the **Mods** tab, press **Import mod .zip** and pick `Kanto-Adventure-2.7.0.zip`. Don't unzip it first.
-4. On the Kanto Adventure row, press **Enable for games** and turn on Yellow.
-5. Go back to Yellow and press **Play**. Restart the game if it asks.
+1. Extract Gen1Recomp into a fresh folder. Open **gen1recomp.exe** inside **gen1recomp-win64**.
+2. Select **Yellow**. If prompted, use **Import ROM** to choose your own English Pokémon Yellow ROM.
+3. Open **Mods → Import mod .zip**. Choose **Kanto-Adventure-2.8.0.zip**. Leave the ZIP intact.
+4. Select **Enable for games** on Kanto Adventure and turn on **Yellow**. Keep standalone copies of the bundled mods disabled.
+5. Apply the changes, restart when prompted and confirm Kanto Adventure shows **2.8.0**. Select **Yellow** and press **Play**.
 
-Gen1Recomp may offer an **Update** button for a newer engine. Kanto Adventure is only tested on v0.3.60, so skip it.
+## What's new in 2.8.0
+
+- Follow the trail east of Woodland Village to meet a group of Pikachu. Watch the callout above the one that needs your help.
+- Try [Thunder Trials](guide/activities.md#thunder-trials) at the Victory Road Center. Your partner attacks automatically while you move, collect EXP and choose upgrades.
+- Ride [Classic Surf](guide/activities.md#classic-surf-and-surf-rush) with any of the five partner families. The first throw in Rocket Quota also works again.
 
 ## Guide
 

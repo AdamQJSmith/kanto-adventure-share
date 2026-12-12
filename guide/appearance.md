@@ -90,7 +90,7 @@ Your rate, the Charm and its on/off state survive both prestige modes. A new rat
 | Rocket | Settle a Rocket quota attempt that reached 15 submissions | Cosmetic. During an active quota, the quota sets the uniform and its rules. |
 | Police | Win 3 rounds in one Officer Jenny patrol | Cosmetic. It does not change Jenny's patrol or story. |
 
-Choose **UNIFORM** in the Start menu to open **PLAYER UNIFORM**. The quota grunt offers the same menu. Each outfit shows WORN, OWNED or what it still needs: 15 QUOTA or 3 PATROL WINS. Choose NORMAL to change back. BACK changes nothing. An active quota locks the Rocket uniform until the attempt ends.
+Choose **Start → MOD MENUS → UNIFORM** to open **PLAYER UNIFORM**. With grouping off, choose **Start → UNIFORM**. A hidden endgame outfit appears after you earn it. The quota grunt offers the same menu. Each outfit shows WORN, OWNED or what it still needs: 15 QUOTA or 3 PATROL WINS. Choose NORMAL to change back. BACK changes nothing. An active quota locks the Rocket uniform until the attempt ends.
 
 Outfits save, load and survive Adventure Prestige. They show in every walking direction, in map transitions, on the Bicycle, while fishing and in Kanto Masters portraits and battle introductions. Surfing and ordinary battle introductions keep the normal trainer look. They never change your trainer identity, story flags, battle rules, earned rewards or how ordinary characters treat you.
 

@@ -183,20 +183,34 @@ For a community comparison, share a screenshot of a **FINAL** card showing the s
 
 **Where:** after three League clears in the current run, talk to Professor Oak in his lab and choose ADVENTURE PRESTIGE. Your Trainer Card shows both prestige ranks.
 
-**Requirements:** a win over Oak in the current run, Adventure rank below 10, no eggs in the party and your designated partner in the party. Review six pages: Summary, Requirements, Pokemon, Progress, Items and Save Safety. The final menu starts on NO - CANCEL.
+**Requirements:** a win over Oak in the current run, Adventure rank below 10, no eggs in the party and your designated partner in the party. In the review menu, open **Partner** to choose **Keep Partner** or **Pick New Partner**. Read **Pokemon** for the reset details and check the Box 12 count when it unlocks. The final menu starts on NO - CANCEL.
 
 | Kept | Reset |
 | --- | --- |
-| Your current party: identities, nicknames, original trainers, shininess and DVs | Every Pokemon outside the party and all Day Care jobs |
+| Your party, plus Box 12 when entering Adventure rank 2 or higher. Each keeps its identity, nickname, original trainer, shininess and DVs | Other stored Pokemon and all Day Care jobs |
 | Lifetime Pokedex knowledge | Money, badges, story and trainer flags |
-| Partner tiers, techniques, earned looks and uniforms | Routine items, ordinary balls, fossils, vitamins, HMs and story items |
+| Each returning partner's own tiers, plus techniques, earned looks and uniforms | Routine items, ordinary balls, fossils, vitamins, HMs and story items |
 | Activity discovery and records | Travel unlocks and active challenges |
 | First-Champion access and Oak's team rotation | Current-run League clears and Oak eligibility |
 | Adventure and Pokedex rank history | Rocket quota attempts and records |
 | Bottle Caps, Rare Candies, PP Ups, Master Balls, TMs and evolution stones, including pending claims | Kanto Masters brackets and points |
 | Shiny odds, the SHINY CHARM, decoded Code Discs and Bill's rescue | Loose Code Discs, which return to their spots |
 
-Your partner returns at level 5 in the party. The rest of your party returns at level 5 in Box 1 in the same order. Your partner goes back to its family's first form and keeps its tiers. Every other Pokemon goes back to the first form of its own line. All of them get fresh moves and PP, no stat training, full health and no status. The new story begins in Oak's Lab before the rival battle.
+**Keep Partner** is the default. Your partner returns at level 5 in the party. The rest return to Box 1 in party order. All returning Pokemon start in their first forms with new moves and PP, full health, no status and no stat training.
+
+### Prestige Box
+
+Before starting your **second Adventure Prestige**, put up to 20 Pokemon in **Box 12**. It reads **PRESTIGE 2 PREP** during Adventure rank 1. Hatch or move eggs out of that box and keep your current partner in the party. Review the count with Oak before confirming. Your first Prestige still clears all boxes.
+
+When you enter rank 2, Box 12 becomes your **Prestige Box**. Its occupants return to that box in their first forms at level 5 on this and every later Adventure Prestige. They follow the same reset rules as your party. Boxes 1 through 11 still clear, so move any former partners you want to keep into the party or Box 12 before each reset. After rank 2 unlocks, Pokedex Prestige leaves Box 12 and its held items untouched.
+
+### Building a team of partners
+
+A **solid gold heart** marks your current partner. A **hollow teal heart** marks a former partner. Check the party, stats screen or PC, even when two Pokemon share a species and nickname.
+
+Choose **Pick New Partner** to send your team to Box 1 and pick a new level 5 partner at Oak's lab. Withdraw your former partner to fight alongside the new one. Each keeps its own earned stat tiers as it evolves. Only the current partner follows you and earns new tiers. High scores, earned looks and equivalent technique milestones carry over, and each new partner earns its stat boosts through its own attempts.
+
+Older saves keep the current partner's tiers. Pokemon retired before 2.9.4 lost their partner identity in those versions, so the game cannot reliably give them back a heart or stat boosts.
 
 Before switching, the game saves and checks the old slot. It then writes and checks a separate PRESTIGE slot. Only after both checks pass does it rename the old slot `PRE-PRESTIGE N BACKUP` and select the new one. N is your previous rank. If any step fails, the old run stays selected. Use the engine's slot selector to go back to a backup.
 
@@ -212,10 +226,10 @@ Before switching, the game saves and checks the old slot. It then writes and che
 
 | Rank | What happens |
 | --- | --- |
-| 1 to 9 | 100 Bottle Caps. Boxed Pokemon are donated and every box is emptied. A new current collection begins. |
+| 1 to 9 | 100 Bottle Caps. Boxed Pokemon are donated except for Box 12 at Adventure rank 2 or higher. A new current collection begins. |
 | 10 | 100 Bottle Caps. Nothing is donated and the completed Pokedex stays at 150. |
 
-Your party never changes. Each species in it counts toward the new collection right away, unless that Pokemon came from a generated or forced-species code encounter. Story, badges, money, items, travel, activity records and permanent upgrades all stay. Lifetime Pokedex knowledge is never erased. After the first reset, Select switches the Pokedex between current and lifetime views.
+Your party never changes. Each species in your party or unlocked Prestige Box counts toward the new collection right away, unless that Pokemon came from a generated or forced-species code encounter. Story, badges, money, items, travel, activity records and permanent upgrades all stay. Lifetime Pokedex knowledge is never erased. After the first reset, Select switches the Pokedex between current and lifetime views.
 
 Pokedex Prestige also writes a checked backup and a separate continuation slot. The two prestige ranks are independent. Adventure Prestige keeps your Pokedex rank. At Pokedex rank 1 to 9 it restarts your current collection from the Pokemon you carry forward. Before your first Pokedex Prestige the collection carries over unchanged. At rank 10 it stays complete.
 

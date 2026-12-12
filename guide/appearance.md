@@ -38,6 +38,8 @@ Choosing Pikachu plays Yellow's opening exactly. Any other partner skips Pikachu
 
 **Follower and mood.** Your partner walks behind you in its own form and colors, normal or shiny. Talk to it to see how it feels, from very upset to bursting with joy. Complete mood support needs Gen1Recomp v0.3.1 or newer.
 
+A solid gold heart marks the current partner. A hollow teal heart marks a former partner. Check the party, stats screen or PC to tell them apart. [Adventure Prestige](progression.md#prestige-box) lets you keep their individual activity boosts.
+
 **Stat tiers.** Activity tiers set fixed base-stat targets for the current form. They never stack. Evolving, saving, loading and prestige all recalculate from the same earned tiers. See [Partner stat tiers](activities.md#partner-stat-tiers).
 
 Classic Surf, Bill's flight and Pikachu's fixed extra Thunder Wave stay Pikachu's by design. Every other activity supports all five families. The full matrix is in [PARTNERS.md](partners.md).
@@ -58,7 +60,7 @@ Classic Surf, Bill's flight and Pikachu's fixed extra Thunder Wave stay Pikachu'
 
 The Gyarados hoods are full cowls shaped for each direction, with colored panels, crests, angry eyes, teeth and whiskers. The face stays open so your partner is easy to recognize. Pikachu's ears poke through. Looks never change species, stats, your trainer identity, collision or story flags. If a look's art is missing or damaged, the game refuses it and never draws Pikachu in its place.
 
-Earned looks, your selected look and your partner's identity save normally and survive boxing, the Day Care, save and load and Adventure Prestige.
+Earned looks and your selected look survive boxing, the Day Care, saving and Adventure Prestige. If you pick a new partner, it can wear the unlocked looks. Your former partner keeps its own earned stat boosts.
 
 **Older saves.** The profile-wide selected-style option is a display request and is not ownership evidence. A save with no modern costume record, or one containing only Gyarados hood keys, restores Surfboard and Balloons independently from per-save evidence in settled mode records or final tiers. Hood keys neither prove nor block those two looks and every hood value stays unchanged. A costume record with any other key stays authoritative. Raw scores are imported through the ordinary activity rules, so they count only when that partner and mode could normally earn the look. Shared Surf prizes, the Light Ball, BIG KAHUNA title and Balloon medals are not direct evidence on their own. Saves previously granted both looks from the shared option are audited once and keep only the looks their own settled evidence proves. Gyarados hoods are never inferred or changed by this audit.
 

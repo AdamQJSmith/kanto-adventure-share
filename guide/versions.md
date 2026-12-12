@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.3
+## Updating to 2.9.4
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,15 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.3.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.3** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.4.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.4** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.4 Partner hearts and the Prestige Box
+
+- A solid gold heart marks your current partner. A hollow teal heart marks a former partner. Look in the party, on the stats screen and in the PC.
+- **Pick New Partner** sends the old partner to Box 1 with its own earned activity stat boosts. The new partner earns its own boosts. Your high scores, looks and technique milestones stay unlocked.
+- **Box 12** carries up to 20 Pokemon into Adventure Prestige 2 and each later adventure. They restart at level 5 in their first forms. Once unlocked, this box also stays safe during Pokedex Prestige donations.
+- Updating keeps your current partner's existing tiers. Earlier versions removed the identity of partners that had already retired, so the game cannot reliably restore those old bonuses or heart markers.
 
 ## 2.9.3 Endgame battle and uniform
 

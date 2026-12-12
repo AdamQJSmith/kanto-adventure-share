@@ -8,7 +8,7 @@ Cycling Coast, surfing, Balloon Flight, Forest Ball and Thunder Trials share one
 
 The minigames are free, repeatable and never touch your party's HP. Hearts, HP bars, shields and upgrades inside a game stay inside that game. Fishing charges a fee, while Officer Jenny's patrol and the Rocket quota use real battles.
 
-Permanent rewards save with the normal slot and survive Adventure Prestige. These are partner stat tiers, earned looks, technique milestones, best records and discovery. Keeping the partner applies them to its reset form. Picking a new partner applies the shared tiers, looks and equivalent milestones only after Oak's exact gift is bound. Individual DVs and current moves are never copied to the gift. Prestige still gives every retained Pokemon fresh level-5 moves, while saved lesson history remains recorded.
+Each partner keeps its own earned stat tiers through Adventure Prestige. A new partner starts with zero tiers, even when your save already has a high score. A qualifying attempt earns the boost without having to beat the old record. Earned looks, technique milestones, activity records and discovery stay with the save. Every returning Pokemon receives fresh level-5 moves. See the [Prestige Box guide](progression.md#prestige-box) before choosing a new partner.
 
 **Expert Bottle Caps.** After your first full League clear, an expert result pays one Bottle Cap each time. The attempt has to reach its natural finish. Retiring, quitting or retrying pays no expert Cap. The target for each desk game is under **RECORD / REWARDS** at those five desks and in the table below. The fisher lists it under **EXPERT CAP TARGET**, the Rocket grunt under **PROGRESS / PRIZES** and Officer Jenny in her rules.
 

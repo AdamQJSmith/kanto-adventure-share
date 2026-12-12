@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.4
+## Updating to 2.9.5
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,14 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.4.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.4** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.5.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.5** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.5 Full-colour portraits
+
+The modern PC, party and stats screens now use the game's full-colour battle portraits. Shiny Pokemon keep their alternate colours when recolouring is enabled. Eggs show the egg icon and keep the species hidden.
+
+In the PC, look for the level at the top left and the partner heart at the top right. The name has its own line below the portrait. A brighter outline shows the selected slot. This update keeps your saves and Prestige progress.
 
 ## 2.9.4 Partner hearts and the Prestige Box
 

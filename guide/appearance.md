@@ -38,6 +38,8 @@ Choosing Pikachu plays Yellow's opening exactly. Any other partner skips Pikachu
 
 **Follower and mood.** Your partner walks behind you in its own form and colors, normal or shiny. Talk to it to see how it feels, from very upset to bursting with joy. Complete mood support needs Gen1Recomp v0.3.1 or newer.
 
+The modern PC, party and stats screens use full-colour battle portraits. In a box, the level sits above the portrait on the left, with the name below.
+
 A solid gold heart marks the current partner. A hollow teal heart marks a former partner. Check the party, stats screen or PC to tell them apart. [Adventure Prestige](progression.md#prestige-box) lets you keep their individual activity boosts.
 
 **Stat tiers.** Activity tiers set fixed base-stat targets for the current form. They never stack. Evolving, saving, loading and prestige all recalculate from the same earned tiers. See [Partner stat tiers](activities.md#partner-stat-tiers).

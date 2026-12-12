@@ -1,13 +1,24 @@
 # Version history and migration
 
-## Updating to 2.8.0
+## Updating to 2.9.1
 
-Download [Kanto Adventure 2.8.0 and Gen1Recomp v0.4.10 for Windows](../README.md#download). The mod still uses `DRAMALESS_SHAPE` as its ID and save owner.
+Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
-1. Close the game. [Back up the whole profile](moving-saves.md), including all slots and options. A cartridge export alone loses mod progress.
-2. Use **Mods → Import mod .zip** to select **Kanto-Adventure-2.8.0.zip**. Players on 2.7.0 and earlier test builds of 2.8.0 need this step once.
-3. Enable Kanto Adventure for Yellow. Restart when prompted. Check the version and your progress before saving. If you go back, restore the matching profile backup as well as the old mod and engine.
-4. For future releases, use **Mods → Check for updates**.
+### Manual update
+
+1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
+2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.1.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.1** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.1 highlights
+
+- Explore [new places inside buildings](interiors.md) and follow [Tideways](tideways.md) between shores.
+- Meet the [Squirtle Squad](activities.md#officer-jennys-patrol) by the water after earning the Thunder Badge. Watch for passing wildlife, small changes in town and new partner reactions.
+- Use the Trainer Card to track [Kanto Arcade scores](progression.md#kanto-arcade) across Adventure Prestige runs.
+- Players on the 2.9.0 preview can use the launcher updater to get the finished interiors and the new post office.
+
+Windows checks on Gen1Recomp v0.4.10 covered a clean install and upgrades from 2.8.0 and the 2.9.0 preview with test saves. A full manual campaign, macOS and linked multiplayer remain unverified.
 
 ## 2.8.0 highlights
 

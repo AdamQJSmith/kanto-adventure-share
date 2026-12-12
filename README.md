@@ -1,37 +1,43 @@
 # Kanto Adventure
 
-Kanto Adventure is a Pokemon Yellow mod for [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp). The whole Yellow story is still there. Around it you get a partner of your choice, minigames, breeding, travel, tournaments, rematches, prestige and a voxel look for the world.
-
-This is a mod, not a game. You need your own English Pokemon Yellow ROM. No ROM is included or linked here.
+Play through Kanto with one of five partners, explore new routes at sea and build up your score between League runs. Kanto Adventure is a mod for [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp). You need your own English Pokémon Yellow ROM.
 
 ## Download
 
-- [Kanto Adventure 2.8.0](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.8.0/Kanto-Adventure-2.8.0.zip) · Mod ZIP
-- [Gen1Recomp v0.4.10 for Windows](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-windows.zip) · Engine used for the Windows checks
+**[Download Kanto Adventure 2.9.1 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.1/Kanto-Adventure-2.9.1.zip)** · [Windows engine v0.4.10](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.1)
+
+Download **Kanto-Adventure-2.9.1.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
-**On 2.7.0 or an early 2.8.0 test copy?** Close the game and [back up your entire profile](guide/moving-saves.md), including the saves folder and `options.lua`. Use the Windows engine above and import the new ZIP once, starting at step 3 below. Keep your old installation until you have checked your save. The ROM and saves stay on your computer.
+1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
+2. On **2.8.0** or the **2.9.0 preview**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.1** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
-Once you have this build, use **Mods → Check for updates** for later mod releases. The engine has its own update process.
+On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
 ## Install on Windows
 
-1. Extract Gen1Recomp into a fresh folder. Open **gen1recomp.exe** inside **gen1recomp-win64**.
-2. Select **Yellow**. If prompted, use **Import ROM** to choose your own English Pokémon Yellow ROM.
-3. Open **Mods → Import mod .zip**. Choose **Kanto-Adventure-2.8.0.zip**. Leave the ZIP intact.
-4. Select **Enable for games** on Kanto Adventure and turn on **Yellow**. Keep standalone copies of the bundled mods disabled.
-5. Apply the changes, restart when prompted and confirm Kanto Adventure shows **2.8.0**. Select **Yellow** and press **Play**.
+1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
+2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.1.zip**.
+4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.1**, select **Yellow** and press **Play**.
 
-## What's new in 2.8.0
+## What's new in 2.9.1
 
-- Follow the trail east of Woodland Village to meet a group of Pikachu. Watch the callout above the one that needs your help.
-- Try [Thunder Trials](guide/activities.md#thunder-trials) at the Victory Road Center. Your partner attacks automatically while you move, collect EXP and choose upgrades.
-- Ride [Classic Surf](guide/activities.md#classic-surf-and-surf-rush) with any of the five partner families. The first throw in Rocket Quota also works again.
+| Cerulean City | Vermilion City |
+| --- | --- |
+| ![A neighbor playing a game in the house east of the break-in](guide/screenshots/cerulean-game.png) | ![The Harbor Post and its red mailbox seen from the dock](guide/screenshots/harbor-post.png) |
+| Ask the neighbor what he's playing. Try the lamp puzzle on his desk. | Relight the Beacon Reef lighthouse, then visit the new post office. |
+
+- **Explore the coast.** Learn Surf, find a striped buoy and open the [Tideways chart](guide/tideways.md). Seven shores connect to ten offshore areas.
+- **Revisit familiar places.** [Look around inside buildings](guide/interiors.md), meet the [Squirtle Squad](guide/activities.md#officer-jennys-patrol) after Lt. Surge and watch how your partner reacts on the road.
+- **Beat your previous run.** Open the Trainer Card and press Left or Right to see [Kanto Arcade](guide/progression.md#kanto-arcade). Your scores stay in your save.
 
 ## Guide
 
-- [Player guide](guide/README.md): what the mod adds and where to find it
+- [Player guide](guide/README.md)
 - [Activities and rewards](guide/activities.md)
 - [Progression, specialists, rematches and prestige](guide/progression.md)
 - [Nursery, travel, Bill and world additions](guide/world-features.md)

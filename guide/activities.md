@@ -422,7 +422,9 @@ A full party and PC or no healthy Pokemon leaves the Gyarados waiting. Saving, l
 
 ## Officer Jenny's patrol
 
-**Category:** [Kanto Adventure] after Officer Jenny's [Yellow] Squirtle event in Vermilion City.
+**Category:** [Kanto Adventure] after the Squirtle event in Vermilion City.
+
+**Finding the Squirtle Squad.** Beat Lt. Surge and talk to Officer Jenny by the water in Vermilion City with your Thunder Badge. A short conversation introduces the squad. Say yes to take its level 10 captain along. You can decline and return later. If your party is full, the captain goes to your active PC Box. Make room there or in your party first if both are full.
 
 Battle a run of Rocket patrol trainers. HP, PP and status carry between rounds. After each win, choose whether to go on. Progress saves between rounds.
 

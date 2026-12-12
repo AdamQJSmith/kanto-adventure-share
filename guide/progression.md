@@ -146,6 +146,37 @@ A full Bag or failed save keeps your points and gives no item. Cups are repeatab
 
 ![The opening Kanto Masters board with all 16 entrants across four rounds and the YOU marker](screenshots/masters-bracket.png)
 
+## Kanto Arcade
+
+
+Open your **Trainer Card** and press **Left** or **Right**. Press **Select** to see the five activity targets. After you prestige, use **Up** and **Down** to compare past runs. Press **A** or **B** to close the card. These are game buttons, so your usual key bindings apply.
+
+The first adventure is run 1. The live total can reach 100,000 points. Each completed Adventure Prestige archives the run and starts the next score at zero, whichever partner option you choose. Your best completed score appears beside the live score. Pokédex Prestige leaves this score alone. At the Adventure rank limit, run 11 stays live.
+
+| Rules 01 | Points | Maximum |
+| --- | ---: | ---: |
+| Each of 8 Gym badges | 3,500 | 28,000 |
+| Each distinct map trainer, up to 250 | 100 | 25,000 |
+| Each activity star, up to 10 | 1,500 | 15,000 |
+| First 3 League clears | 7,000 | 21,000 |
+| Defeat Oak in BATTLE OAK | 11,000 | 11,000 |
+
+Grades start at D. The thresholds are 30,000 for C, 55,000 for B, 75,000 for A, 90,000 for S and 100,000 for S+.
+
+Each activity awards up to two stars per adventure. A better result can add the missing star. Repeating a result never stacks points.
+
+| Activity | First star | Both stars |
+| --- | ---: | ---: |
+| Cycling Coast | 210 seconds or less | 166 seconds or less |
+| Classic Surf or Surf Rush | 2,500 or 4,000 | 5,800 or 12,000 |
+| Balloon Flight | 10 gates | 40 gates |
+| Forest Ball | 2,800 | 4,800 in round 2 |
+| Thunder Trials | 2,500 | 18,000 |
+
+Both surf modes share two stars. Badges, trainer victories, League clears and Oak's challenge use current adventure progress. Activity stars start with new results in this build, since lifetime records can belong to an earlier adventure. Your old personal records and rewards stay intact.
+
+For a community comparison, share a screenshot of a **FINAL** card showing the same rules number. The card includes your trainer name. Scores are local and unverified. The mod sends no scores or saves to a server.
+
 ## Adventure Prestige
 
 [Kanto Adventure] Start a new Kanto adventure and take your chosen team with you.

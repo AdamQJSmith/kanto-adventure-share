@@ -4,15 +4,15 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.6 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.6/Kanto-Adventure-2.9.6.zip)** · [Windows engine v0.4.13](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.6)
+**[Download Kanto Adventure 2.9.7 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.7/Kanto-Adventure-2.9.7.zip)** · [Windows engine v0.4.13](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.7)
 
-Download **Kanto-Adventure-2.9.6.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.7.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0**, **2.9.0**, **2.9.1**, **2.9.2**, **2.9.3**, **2.9.4** or **2.9.5**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.6** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0**, **2.9.0**, **2.9.1**, **2.9.2**, **2.9.3**, **2.9.4**, **2.9.5** or **2.9.6**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.7** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
@@ -20,9 +20,15 @@ On **2.7.0** or a test copy that cannot find the update, follow the [manual upda
 
 1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.6.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.7.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.6**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.7**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.7
+
+Night lighting stays in windows and door panes. Grass, paths and trees keep their normal night colours. Distant people no longer show through rooftops as bright patches. The player and nearby characters still have silhouettes when that option is enabled.
+
+The Badge House in Cerulean has a framed canal chart beside the back door. It gives the same fishing hint. The potted plants in houses and Pokémon Centers have thinner edges so the gaps between leaves stay visible.
 
 ## What's new in 2.9.6
 

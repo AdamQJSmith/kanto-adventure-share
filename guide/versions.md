@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.6
+## Updating to 2.9.7
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,14 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.6.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.6** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.7.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.7** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.7 Cerulean and night lighting
+
+Night lighting stays in windows and door panes. Grass, paths and trees keep their normal night colours. Distant people no longer show through rooftops as bright patches. The player and nearby characters still have silhouettes when that option is enabled.
+
+The Badge House in Cerulean has a framed canal chart beside the back door. It gives the same fishing hint. The potted plants in houses and Pokémon Centers have thinner edges so the gaps between leaves stay visible.
 
 ## 2.9.6 Pause and Save
 

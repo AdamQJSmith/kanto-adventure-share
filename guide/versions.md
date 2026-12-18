@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.7
+## Updating to 2.9.8
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,14 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.7.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.7** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.8.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.8** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.8 Poké Mart controls
+
+At Poké Marts, each press of Up or Down moves one row between Buy, Sell and Quit. In the item lists, tap to move one row or hold to scroll. Faster menu settings keep the same scrolling pace.
+
+The clerk's greeting and item list now hide the stray `{DONE}` marker in the modern interface. Prices, stock and saves are unchanged.
 
 ## 2.9.7 Cerulean and night lighting
 

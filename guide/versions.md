@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.9
+## Updating to 2.9.10
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.9.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.9** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.10.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.10** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.10 Permanent cave trails and smaller shallows
+
+Cross Mt. Moon or Rock Tunnel once and the pale trail stays connected in both directions for the rest of that adventure. Turning around or using an Escape Rope leaves the gaps in place. Each cave unlocks separately. Starting a new Adventure Prestige run resets both trails.
+
+On Routes 12, 13, 19, 20 and 21, look for short stretches of lighter blue near the shore, piers and islands. You can Surf there without random battles. Most of the water stays deep, with the usual encounter rates. The original waves and reflections show through.
+
+Older saves have no crossing record. The update credits a return trip already in progress or a visit to the town beyond a cave paired with progress inside it. If the trail still has gaps, cross the cave once to connect it.
 
 ## 2.9.9 Cave trails and Surf shallows
 

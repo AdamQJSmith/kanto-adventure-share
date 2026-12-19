@@ -2,11 +2,11 @@
 
 ## Cave trails and Surf shallows
 
-Follow the pale stone through Mt. Moon and Rock Tunnel to avoid random battles. On the way to Cerulean or Lavender, the trail breaks in a few places. Cross the rough ground to pick it up again, or step off whenever you want to look for wild Pokémon.
+Cross Mt. Moon or Rock Tunnel once and the pale trail stays connected in both directions for the rest of that adventure. Turning around or using an Escape Rope leaves the gaps in place. Each cave unlocks separately. Starting a new Adventure Prestige run resets both trails.
 
-Enter Mt. Moon from the Cerulean side or Rock Tunnel from the Lavender side and the trail connects all the way back. Saving inside keeps that direction. You still need Flash to light up Rock Tunnel.
+On Routes 12, 13, 19, 20 and 21, look for short stretches of lighter blue near the shore, piers and islands. You can Surf there without random battles. Most of the water stays deep, with the usual encounter rates. The original waves and reflections show through.
 
-On Routes 12, 13, 19, 20 and 21, look for turquoise water. You can Surf along the shallows without random battles or take a shortcut through deeper water. Encounter rates off the trail and in deep water stay the same. Trainers, fishing and other caves are unchanged.
+Older saves have no crossing record. The update credits a return trip already in progress or a visit to the town beyond a cave paired with progress inside it. If the trail still has gaps, cross the cave once to connect it.
 
 ## Day Care Nursery and breeding
 

@@ -1,5 +1,13 @@
 # Nursery, travel, Bill and world additions
 
+## Cave trails and Surf shallows
+
+Follow the pale stone through Mt. Moon and Rock Tunnel to avoid random battles. On the way to Cerulean or Lavender, the trail breaks in a few places. Cross the rough ground to pick it up again, or step off whenever you want to look for wild Pokémon.
+
+Enter Mt. Moon from the Cerulean side or Rock Tunnel from the Lavender side and the trail connects all the way back. Saving inside keeps that direction. You still need Flash to light up Rock Tunnel.
+
+On Routes 12, 13, 19, 20 and 21, look for turquoise water. You can Surf along the shallows without random battles or take a shortcut through deeper water. Encounter rates off the trail and in deep water stay the same. Trainers, fishing and other caves are unchanged.
+
 ## Day Care Nursery and breeding
 
 **Category:** [Kanto Adventure] expansion of the [Yellow] Route 5 Day Care.

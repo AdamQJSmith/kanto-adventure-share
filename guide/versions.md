@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.8
+## Updating to 2.9.9
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.8.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.8** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.9.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.9** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.9 Cave trails and Surf shallows
+
+Follow the pale stone through Mt. Moon and Rock Tunnel to avoid random battles. On the way to Cerulean or Lavender, the trail breaks in a few places. Cross the rough ground to pick it up again, or step off whenever you want to look for wild Pokémon.
+
+Enter Mt. Moon from the Cerulean side or Rock Tunnel from the Lavender side and the trail connects all the way back. Saving inside keeps that direction. You still need Flash to light up Rock Tunnel.
+
+On Routes 12, 13, 19, 20 and 21, look for turquoise water. You can Surf along the shallows without random battles or take a shortcut through deeper water. Encounter rates off the trail and in deep water stay the same. Trainers, fishing and other caves are unchanged.
 
 ## 2.9.8 Poké Mart controls
 

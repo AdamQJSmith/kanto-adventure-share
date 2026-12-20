@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.10
+## Updating to 2.9.11
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.10.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.10** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.11.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.11** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.11 Battle settings and optional stories
+
+Misty now battles you over the pool, and Brock’s statues stay out of the way. Battles use 38 settings across Kanto, from the tall grass on Route 1 to the Champion’s room. Attacks keep their original animation frames with brighter colors. Ice Beam and Thunderbolt follow the fighters, and the whole Poké Ball stays visible when you make a catch.
+
+There are eight optional stories along the way. Look for A.J.’s tent on Route 6, a blue glint in Mt. Moon and a singing Jigglypuff near the south exit of Fuchsia City. You can leave any of them for later.
+
+Outdoor lighting now follows the sun and moon. You’ll also see clearer character shadows and updated walking and cycling sprites.
 
 ## 2.9.10 Permanent cave trails and smaller shallows
 

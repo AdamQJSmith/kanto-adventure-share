@@ -4,15 +4,15 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.10 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.10/Kanto-Adventure-2.9.10.zip)** · [Windows engine v0.4.13](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.10)
+**[Download Kanto Adventure 2.9.11 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.11/Kanto-Adventure-2.9.11.zip)** · [Windows engine v0.4.13](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.11)
 
-Download **Kanto-Adventure-2.9.10.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.11.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0**, **2.9.0**, **2.9.1**, **2.9.2**, **2.9.3**, **2.9.4**, **2.9.5**, **2.9.6** or **2.9.7**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.10** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.10**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.11** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
@@ -20,9 +20,17 @@ On **2.7.0** or a test copy that cannot find the update, follow the [manual upda
 
 1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.10.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.11.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.10**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.11**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.11
+
+Misty now battles you over the pool, and Brock’s statues stay out of the way. Battles use 38 settings across Kanto, from the tall grass on Route 1 to the Champion’s room. Attacks keep their original animation frames with brighter colors. Ice Beam and Thunderbolt follow the fighters, and the whole Poké Ball stays visible when you make a catch.
+
+There are eight optional stories along the way. Look for A.J.’s tent on Route 6, a blue glint in Mt. Moon and a singing Jigglypuff near the south exit of Fuchsia City. You can leave any of them for later.
+
+Outdoor lighting now follows the sun and moon. You’ll also see clearer character shadows and updated walking and cycling sprites.
 
 ## What's new in 2.9.10
 

@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.11
+## Updating to 2.9.12
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.11.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.11** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.12.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.12** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.12 Wild encounters, Surf and trainer styles
+
+If you spot a Pidgey in the grass, walk or run toward it. Your next grass encounter on that route will be a Pidgey. You can do the same with a Pokémon swimming underwater. Only species you can encounter there appear. Repel and safe paths still work, fishing stays separate, and leaving the area ends the chase.
+
+Open **Options → Display → Pokémon Art → Surf ride** to preview the four new rides. **Gen 3** matches the boy or girl you picked and is the default. **Red cap** uses the round dark mount. Choose **Lapras** to swim solo or **Lapras rider** for the blue-haired trainer. You can still choose Gen 1, Partner, Pikachu or Automatic.
+
+Choose a boy or girl when you start a new adventure. You can change battle and menu sprites separately, preview trainer styles and adjust attack colors. Battle introductions now show full trainers. This update also improves minigame animations, the Beacon Reef lighthouse and how partners face characters during story scenes.
 
 ## 2.9.11 Battle settings and optional stories
 

@@ -61,6 +61,59 @@ Once you own an HM, a **FIELD MOVES** entry appears in the Start menu below POKE
 
 The Victory Road Center becomes a Fly destination once you have visited it. It has healing, Thunder Trials and an Abra pad. A field action that fails or is blocked leaves your position and save unchanged.
 
+### Pidgey Post and Free Flight
+
+Get HM02 from the woman on Route 16 and earn the Thunder Badge. Face the back door inside her house and press A. Talk to the keeper at the red loft, then follow the path to the striped windsock.
+
+A courier is stranded on the little island. Fly to the bird, descend, then press A to help. Guide it back to the loft and repeat the landing steps. You can try as often as you like. There is no timer.
+
+Once the bird is home, choose **Fly > Free Flight** outdoors. Choose **Town Map** for the original list of destinations. Abra travel works as before.
+
+| Action | Game controls | Default keyboard |
+| --- | --- | --- |
+| Steer | D-pad | Arrow keys or WASD |
+| Switch between cruise and glide | Select | Tab |
+| Check the flight map | Start | Esc |
+| Descend and line up a landing | A, then D-pad | Z, then arrow keys or WASD |
+| Land on the green marker | A again | Z again |
+| Close the map, rise or return to the starting point | B | X |
+
+You can fly over new places. To land, choose a safe spot on a stretch of ground you have already reached. A fence, waterway or checkpoint can separate two parts of the same route. If the marker is red, check the message and move one tile at a time. If you are carrying mail, the envelope on the map marks your next stop.
+
+Older saves remember visited towns. Walk onto a route or island once if your save has no record of reaching that side. Adventure Prestige resets the flight lesson and travel history.
+
+#### Carrying mail
+
+Once you rescue the bird, check the bag at the loft or open **Start > Mod Menus > Pidgey Post** inside a Pokémon Center or the Vermilion post office. The board lists up to three jobs with their destinations, difficulty and item rewards. Visit more towns and islands to open new routes.
+
+1. Press **A** to review a job. Press **A** again to take it. You can carry one job at a time.
+2. Head outdoors and choose **Fly > Free Flight**. Follow the envelope and descend near it. Look for **Deliver here** before you land.
+3. Find the person on the address card. Press **A** and choose **Hand Over**. Choose **Talk** to use their regular conversation.
+4. Pick another job at any pickup point. There is no daily limit.
+
+Open **Pidgey Post** from the pause menu anywhere to review your current job or return it without payment. Saving keeps your job. If your bag is full at the handoff, make room and reopen **Pidgey Post** to claim your reward.
+
+| Job | What to do |
+| --- | --- |
+| Express | Hand over the package within two minutes of takeoff for an extra item. Menus count toward the time. A late delivery still earns the base reward. |
+| Fragile | Descend close to the marker and hold still until the landing indicator turns green. |
+| Lost | Find Kit, the hiker, near the marker and return the missing item. |
+| Relay | Visit both recipients in order. The second handoff pays for the whole run. |
+| Island | Take supplies to a coastal stop you have already reached on foot. |
+
+Relay and island jobs open after 10 deliveries. Press **Start** on the board to see your best Express time and your progress toward the next rank. Use **Left** and **Right** to select a flight trail.
+
+| Deliveries | Rank | New trail |
+| --- | --- | --- |
+| 0 | Trainee | Off |
+| 10 | Courier | Sky blue |
+| 25 | Express Courier | Coral |
+| 50 | Senior Courier | Mint |
+| 100 | Master Courier | Violet |
+| 250 | Kanto Postmaster | Gold |
+
+Your badges and rank improve the rewards. Some harder jobs can pay evolution stones or Rare Candy. Adventure Prestige keeps your delivery count, rank, trails and Express records. Finish any outstanding job and collect its reward before starting a new adventure.
+
 ## Bill's PC rescue and arcade
 
 **Category:** [Kanto Adventure] after Bill's [Yellow] cell-separator story.

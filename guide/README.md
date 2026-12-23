@@ -2,13 +2,15 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.12](../README.md#download) with Gen1Recomp v0.4.13 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.13](../README.md#download) with Gen1Recomp v0.4.20 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
 ![The opening bedroom in Kanto Adventure's colored voxel presentation, with the trainer at the blue PC](screenshots/presentation-bedroom.png)
 
 ## What Kanto Adventure changes
+
+- After you get Fly, visit [Pidgey Post](world-features.md#pidgey-post-and-free-flight) to unlock Free Flight and delivery jobs.
 
 - **Your partner.** Oak offers Pikachu, Eevee, Bulbasaur, Charmander or Squirtle. Your choice follows you, grows through activities and can wear earned looks.
 - **Activities.** Cycling Coast, Classic Surf, Surf Rush, Balloon Flight, two Forest Ball courses, Thunder Trials, Net Hunt, the Seafoam Ice Slide, two Seafoam cups and Pallet Pond fishing.

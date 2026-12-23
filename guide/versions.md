@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.12
+## Updating to 2.9.13
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,20 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.12.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.12** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.13.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.13** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.13 Free Flight, deliveries and side trips
+
+Get HM02 on Route 16 and earn the Thunder Badge. Go through the back door of the Fly house and talk to the keeper at Pidgey Post. Rescue the stranded courier to unlock **Free Flight**. Steer over Kanto and choose a safe landing spot on ground you’ve already reached. The regular Fly menu and Abra travel are still available.
+
+Pick up repeatable delivery jobs at the loft, a Pokémon Center or the Vermilion post office. Each job shows the destination and item reward before you accept it. If your Bag is full, make room and collect the reward later from **Pidgey Post**.
+
+Explore Cerulean Hollow, Pokémopolis, Diglett Valley, Maiden Peak, Flint Mill and Sunnytown. At Flint Mill, divert the water at the blue gate and open the red gate to start the waterwheel and power the lift.
+
+In 3D, the wheel turns with the current, boats have open hulls and the lighthouse has a railing around the lantern room. Classic mode keeps the original sprites.
+
+See [Pidgey Post and Free Flight](world-features.md#pidgey-post-and-free-flight) for controls and rewards.
 
 ## 2.9.12 Wild encounters, Surf and trainer styles
 

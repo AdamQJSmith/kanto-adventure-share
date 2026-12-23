@@ -4,25 +4,37 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.12 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.12/Kanto-Adventure-2.9.12.zip)** · [Windows engine v0.4.13](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.12)
+**[Download Kanto Adventure 2.9.13 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.13/Kanto-Adventure-2.9.13.zip)** · [Windows engine v0.4.20](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.13)
 
-Download **Kanto-Adventure-2.9.12.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.13.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.11**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.12** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.12**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.13** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
 ## Install on Windows
 
-1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
+1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.12.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.13.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.12**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.13**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.13
+
+Get HM02 on Route 16 and earn the Thunder Badge. Go through the back door of the Fly house and talk to the keeper at Pidgey Post. Rescue the stranded courier to unlock **Free Flight**. Steer over Kanto and choose a safe landing spot on ground you’ve already reached. The regular Fly menu and Abra travel are still available.
+
+Pick up repeatable delivery jobs at the loft, a Pokémon Center or the Vermilion post office. Each job shows the destination and item reward before you accept it. If your Bag is full, make room and collect the reward later from **Pidgey Post**.
+
+Explore Cerulean Hollow, Pokémopolis, Diglett Valley, Maiden Peak, Flint Mill and Sunnytown. At Flint Mill, divert the water at the blue gate and open the red gate to start the waterwheel and power the lift.
+
+In 3D, the wheel turns with the current, boats have open hulls and the lighthouse has a railing around the lantern room. Classic mode keeps the original sprites.
+
+See [Pidgey Post and Free Flight](guide/world-features.md#pidgey-post-and-free-flight) for controls and rewards.
 
 ## What's new in 2.9.12
 

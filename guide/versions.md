@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.13
+## Updating to 2.9.14
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,14 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.13.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.13** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.14.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.14** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.14 Flint Mill and seven story locations
+
+Flint Mill’s wheel now spans the channel. Open the blue gate, then use the red lever by the wheel. The paddles turn with the current and leave a trail of foam downstream. If you’ve already powered the lift, the wheel runs when you return.
+
+In 3D, the camera follows you through seven rebuilt locations. Visit the training yard and tent on Route 6, the Route 7 hedgerow, the light shaft in Mt. Moon, the pier on Route 25, the backstage room in Lavender and Stone Terrace in the Cinder Keys. Classic mode keeps the original sprites and backgrounds.
 
 ## 2.9.13 Free Flight, deliveries and side trips
 

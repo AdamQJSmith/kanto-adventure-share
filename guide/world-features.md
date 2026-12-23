@@ -1,5 +1,13 @@
 # Nursery, travel, Bill and world additions
 
+## Flint Mill and the waterwheel
+
+After you earn the Boulder Badge, take the trail on the east side of Pewter City. Talk to Flint near the wheel. Walk east along the dry channel and open the blue gate. Return along the channel and open the red gate from the wheel side.
+
+The lift now takes you to the lookout. To cross the water on foot, follow the boards around the north side of the wheel and turn east onto the bridge. The lift and bridge stay open when you return.
+
+In 3D, the paddles turn with the current. Classic mode keeps the original wheel animation. If you saved on the old planks where the wheel now turns, you’ll resume on the bank beside the wheel.
+
 ## Cave trails and Surf shallows
 
 Cross Mt. Moon or Rock Tunnel once and the pale trail stays connected in both directions for the rest of that adventure. Turning around or using an Escape Rope leaves the gaps in place. Each cave unlocks separately. Starting a new Adventure Prestige run resets both trails.

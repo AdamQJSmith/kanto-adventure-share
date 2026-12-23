@@ -2,11 +2,11 @@
 
 ## Flint Mill and the waterwheel
 
-After you earn the Boulder Badge, take the trail on the east side of Pewter City. Talk to Flint near the wheel. Walk east along the dry channel and open the blue gate. Return along the channel and open the red gate from the wheel side.
+After you earn the Boulder Badge, take the trail on the east side of Pewter City. Talk to Flint west of the workshop. Walk east along the dry channel and open the blue gate. Return along the channel and pull the red lever to start the wheel.
 
-The lift now takes you to the lookout. To cross the water on foot, follow the boards around the north side of the wheel and turn east onto the bridge. The lift and bridge stay open when you return.
+The lift now takes you to the lookout. To reach the other bank, walk two steps east from the red lever, turn south across the narrow stone crossing and follow the dirt path east to the wooden bridge. The lift and bridge stay open when you return.
 
-In 3D, the paddles turn with the current. Classic mode keeps the original wheel animation. If you saved on the old planks where the wheel now turns, you’ll resume on the bank beside the wheel.
+The wheel turns against the workshop wall. Approach from the east to inspect it. Classic mode keeps the original wheel animation. If you saved where the workshop or wheel now stands, you’ll resume on nearby ground or in open water if you were using Surf.
 
 ## Cave trails and Surf shallows
 

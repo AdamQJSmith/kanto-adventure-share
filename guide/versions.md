@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.14
+## Updating to 2.9.15
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,14 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.14.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.14** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.15.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.15** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.15 Outdoor scenery
+
+Rocks, hedges, reeds and other plants now have depth and cast shadows in 3D across ten outdoor areas. You can see the change along the banks of Cerulean Hollow, around Celadon’s pond and under the trees in Pikachu Clearing.
+
+Classic mode keeps the original sprites. Paths, encounters and story progress stay the same.
 
 ## 2.9.14 Flint Mill and seven story locations
 

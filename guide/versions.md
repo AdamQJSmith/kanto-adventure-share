@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.15
+## Updating to 2.9.16
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,14 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.15.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.15** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.16.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.16** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.16 Scenery and Code Discs
+
+Thunder Trials now has 3D trees and rocks. In the Tideways, reefs rise out of the water and fish circle the fishing spots. You’ll also see more depth in the Day Care egg, Code Discs and small details along roads, in forests and inside caves. Classic mode keeps the original sprites.
+
+Three Code Discs that were missing are back in both modes. Look for Teleport in the southwest corner of Lavender Town, Safari Time west of the Fuchsia City zoo and Use Surfboard on the north beach of Route 19.
 
 ## 2.9.15 Outdoor scenery
 

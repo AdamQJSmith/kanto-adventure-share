@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.16
+## Updating to 2.9.17
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.16.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.16** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.17.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.17** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.17 Field objects and minigames
+
+Item Poké Balls and Strength boulders now have 3D models. You can tell the Dome and Helix fossils apart before you pick one at Mt. Moon. The Fuchsia exhibit shows the fossil you left behind.
+
+Net Hunt has a new forest clearing. The trees fade when they cover your partner or a bug. In Balloon Flight, you’ll pass Pokémon Tower, sailboats and cargo docks. Pallet Pond has a new pier and underwater scenery.
+
+Classic mode keeps the original sprites. The controls, collision rules and rewards stay the same.
 
 ## 2.9.16 Scenery and Code Discs
 

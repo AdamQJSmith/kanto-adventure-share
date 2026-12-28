@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.20
+## Updating to 2.9.21
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.20.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.20** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.21.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.21** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.21 Running Shoes in Viridian City
+
+Talk to the jogger in the white headband and orange vest just left of Viridian City’s Pokémon Center. He stops when you walk up and gives you the Running Shoes. You can get them on your first visit to town, before you get the Pokédex.
+
+Tap **X** on the keyboard or **B** on a controller to run. Tap again to walk.
+
+This replaces the Route 1 ledge challenge. If you already started it in 2.9.20, you get the shoes automatically when you return to the field. If you already have them, you keep your current setting.
 
 ## 2.9.20 Seven Old Gym types and Running Shoes
 

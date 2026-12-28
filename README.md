@@ -4,15 +4,15 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.20 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.20/Kanto-Adventure-2.9.20.zip)** · [Windows engine v0.4.21](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.20)
+**[Download Kanto Adventure 2.9.21 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.21/Kanto-Adventure-2.9.21.zip)** · [Windows engine v0.4.21](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.21)
 
-Download **Kanto-Adventure-2.9.20.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.21.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.19**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.20** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.20**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.21** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
@@ -20,9 +20,17 @@ On **2.7.0** or a test copy that cannot find the update, follow the [manual upda
 
 1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.20.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.21.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.20**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.21**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.21
+
+Talk to the jogger in the white headband and orange vest just left of Viridian City’s Pokémon Center. He stops when you walk up and gives you the Running Shoes. You can get them on your first visit to town, before you get the Pokédex.
+
+Tap **X** on the keyboard or **B** on a controller to run. Tap again to walk.
+
+This replaces the Route 1 ledge challenge. If you already started it in 2.9.20, you get the shoes automatically when you return to the field. If you already have them, you keep your current setting.
 
 ## What's new in 2.9.20
 
@@ -31,8 +39,6 @@ On Route 5, look for the wooden arrow north of the Day Care. Follow Laurel Trail
 Each leader you beat takes their type out of the draw. The lobby book tracks your wins and shows the leaders’ teams. Beat all seven types and the full draw returns. The guide on your left as you enter the court can also call in a type of your choice for that visit. Your record carries through Adventure Prestige.
 
 Dragon and Ghost trainers now mix in other species. Every trainer in the Old Gym has a team with no repeated Pokémon.
-
-On Route 1, talk to the boy who explains the ledges. Jump down two different ledges toward Pallet Town and check the sign to earn Running Shoes. Tap **X** on the keyboard or **B** on a controller to run. Tap again to walk.
 
 Under **Options → Speed**, World Speed changes the pace of the overworld. Run Speed changes how fast you run. With Speed Keys set to Toggle, press **1** to use Fast Preset and **0** to return to normal.
 

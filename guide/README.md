@@ -2,7 +2,7 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.20](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.21](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
@@ -16,7 +16,11 @@ Each leader you beat takes their type out of the draw. The lobby book tracks you
 
 Dragon and Ghost trainers now mix in other species. Every trainer in the Old Gym has a team with no repeated Pokémon.
 
-On Route 1, talk to the boy who explains the ledges. Jump down two different ledges toward Pallet Town and check the sign to earn Running Shoes. Tap **X** on the keyboard or **B** on a controller to run. Tap again to walk.
+Talk to the jogger in the white headband and orange vest just left of Viridian City’s Pokémon Center. He stops when you walk up and gives you the Running Shoes. You can get them on your first visit to town, before you get the Pokédex.
+
+Tap **X** on the keyboard or **B** on a controller to run. Tap again to walk.
+
+This replaces the Route 1 ledge challenge. If you already started it in 2.9.20, you get the shoes automatically when you return to the field. If you already have them, you keep your current setting.
 
 Under **Options → Speed**, World Speed changes the pace of the overworld. Run Speed changes how fast you run. With Speed Keys set to Toggle, press **1** to use Fast Preset and **0** to return to normal.
 

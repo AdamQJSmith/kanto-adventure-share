@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.18
+## Updating to 2.9.19
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.18.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.18** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.19.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.19** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.19 Six indoor objects in 3D
+
+Daisy’s Town Map now lies open on the table at Blue’s house. Look closely at Mr. Fuji’s copy of Pokémon Monthly and you can see where someone clipped out the prize entry form.
+
+Four more objects have 3D models. The clipboard rests beside the parcel at the Mt. Moon Pokémon Center. SPEARY’s nameplate hangs on the wall in Viridian City. In Vermilion and Saffron, look for the letter to Pippi and the PP Up note.
+
+Classic mode keeps the original sprites. The dialogue and the way you get the Town Map are unchanged.
 
 ## 2.9.18 Laurel Trail and the Old Gym
 

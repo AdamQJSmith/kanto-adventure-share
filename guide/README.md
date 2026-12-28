@@ -2,11 +2,23 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.19](../README.md#download) with Gen1Recomp v0.4.20 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.20](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
 ![The opening bedroom in Kanto Adventure's colored voxel presentation, with the trainer at the blue PC](screenshots/presentation-bedroom.png)
+
+## The Old Gym and Running Shoes
+
+On Route 5, look for the wooden arrow north of the Day Care. Follow Laurel Trail across the creek to the Old Gym. You can visit the lobby and hear its story on your first trip. Beat the Elite Four and the Champion to open the court.
+
+Each leader you beat takes their type out of the draw. The lobby book tracks your wins and shows the leaders’ teams. Beat all seven types and the full draw returns. The guide on your left as you enter the court can also call in a type of your choice for that visit. Your record carries through Adventure Prestige.
+
+Dragon and Ghost trainers now mix in other species. Every trainer in the Old Gym has a team with no repeated Pokémon.
+
+On Route 1, talk to the boy who explains the ledges. Jump down two different ledges toward Pallet Town and check the sign to earn Running Shoes. Tap **X** on the keyboard or **B** on a controller to run. Tap again to walk.
+
+Under **Options → Speed**, World Speed changes the pace of the overworld. Run Speed changes how fast you run. With Speed Keys set to Toggle, press **1** to use Fast Preset and **0** to return to normal.
 
 ## What Kanto Adventure changes
 

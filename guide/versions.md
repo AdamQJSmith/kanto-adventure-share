@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.19
+## Updating to 2.9.20
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,22 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.19.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.19** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.20.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.20** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.20 Seven Old Gym types and Running Shoes
+
+On Route 5, look for the wooden arrow north of the Day Care. Follow Laurel Trail across the creek to the Old Gym. You can visit the lobby and hear its story on your first trip. Beat the Elite Four and the Champion to open the court.
+
+Each leader you beat takes their type out of the draw. The lobby book tracks your wins and shows the leaders’ teams. Beat all seven types and the full draw returns. The guide on your left as you enter the court can also call in a type of your choice for that visit. Your record carries through Adventure Prestige.
+
+Dragon and Ghost trainers now mix in other species. Every trainer in the Old Gym has a team with no repeated Pokémon.
+
+On Route 1, talk to the boy who explains the ledges. Jump down two different ledges toward Pallet Town and check the sign to earn Running Shoes. Tap **X** on the keyboard or **B** on a controller to run. Tap again to walk.
+
+Under **Options → Speed**, World Speed changes the pace of the overworld. Run Speed changes how fast you run. With Speed Keys set to Toggle, press **1** to use Fast Preset and **0** to return to normal.
+
+In Free Flight, rooftops and trees now rise into 3D as you descend. Classic mode keeps its original sprites.
 
 ## 2.9.19 Six indoor objects in 3D
 

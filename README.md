@@ -4,15 +4,15 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.17 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.17/Kanto-Adventure-2.9.17.zip)** · [Windows engine v0.4.20](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.17)
+**[Download Kanto Adventure 2.9.18 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.18/Kanto-Adventure-2.9.18.zip)** · [Windows engine v0.4.20](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.18)
 
-Download **Kanto-Adventure-2.9.17.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.18.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.14**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.17** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.17**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.18** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
@@ -20,9 +20,19 @@ On **2.7.0** or a test copy that cannot find the update, follow the [manual upda
 
 1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.17.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.18.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.17**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.18**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.18
+
+Follow Laurel Trail off Route 5, just north of the Day Care. The Old Gym has changed hands so many times that nobody remembers its original type. You can visit the lobby early. Once you’re Champion, the court opens.
+
+Each visit brings in a different team. Beat any two of the three rookies to open the first gate, then any two of the three veterans to reach the leader. Your opponents fight one level above your party’s rounded average, up to level 100.
+
+The leader has no badge to give you. Win a Bottle Cap for beating them, or two if you beat all six trainers first. Saving and reloading keeps your progress. Leaving the court ends the run.
+
+In 3D, look for the insect in the Old Amber at Pewter Museum, the two open Pokédexes in Oak’s lab, the diaries in Pokémon Mansion and the research clipboards at Silph Co. Classic mode keeps the original sprites.
 
 ## What's new in 2.9.17
 

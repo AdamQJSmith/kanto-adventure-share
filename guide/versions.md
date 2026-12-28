@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.17
+## Updating to 2.9.18
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,18 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.17.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.17** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.18.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.18** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.18 Laurel Trail and the Old Gym
+
+Follow Laurel Trail off Route 5, just north of the Day Care. The Old Gym has changed hands so many times that nobody remembers its original type. You can visit the lobby early. Once you’re Champion, the court opens.
+
+Each visit brings in a different team. Beat any two of the three rookies to open the first gate, then any two of the three veterans to reach the leader. Your opponents fight one level above your party’s rounded average, up to level 100.
+
+The leader has no badge to give you. Win a Bottle Cap for beating them, or two if you beat all six trainers first. Saving and reloading keeps your progress. Leaving the court ends the run.
+
+In 3D, look for the insect in the Old Amber at Pewter Museum, the two open Pokédexes in Oak’s lab, the diaries in Pokémon Mansion and the research clipboards at Silph Co. Classic mode keeps the original sprites.
 
 ## 2.9.17 Field objects and minigames
 

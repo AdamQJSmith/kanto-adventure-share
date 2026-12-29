@@ -4,15 +4,15 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.21 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.21/Kanto-Adventure-2.9.21.zip)** · [Windows engine v0.4.21](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.21)
+**[Download Kanto Adventure 2.9.22 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.22/Kanto-Adventure-2.9.22.zip)** · [Windows engine v0.4.21](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.22)
 
-Download **Kanto-Adventure-2.9.21.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.22.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.20**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.21** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.21**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.22** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
@@ -20,9 +20,19 @@ On **2.7.0** or a test copy that cannot find the update, follow the [manual upda
 
 1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.21.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.22.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.21**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.22**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.22
+
+On Route 18, look for the wooden pier at the bottom of Cycling Road. Face it and choose **Park Bike**. From Fuchsia, you can walk to the green leaf sign just east of the gatehouse. Both paths meet before the first of three trainers.
+
+Across the creek, look for Paras by the planters outside Cassandra’s herb shop. Help it through three practice battles. You can take a break between matches. Once Paras evolves, Cassandra gives you a Full Heal and cuts her prices in half for the rest of your adventure.
+
+Bring HM03 and the Soul Badge to the village pier. Surf south through Mossgreen Cove to reach Route 20 west of the Seafoam Islands. The return trip opens after your first crossing.
+
+To ride back onto Cycling Road, use the west exit with your Bicycle in your bag. You must have parked there at least once. The east exit takes you back toward Fuchsia on foot.
 
 ## What's new in 2.9.21
 

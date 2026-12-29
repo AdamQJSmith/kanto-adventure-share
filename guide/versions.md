@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.21
+## Updating to 2.9.22
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,18 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.21.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.21** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.22.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.22** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.22 Mossgreen Village
+
+On Route 18, look for the wooden pier at the bottom of Cycling Road. Face it and choose **Park Bike**. From Fuchsia, you can walk to the green leaf sign just east of the gatehouse. Both paths meet before the first of three trainers.
+
+Across the creek, look for Paras by the planters outside Cassandra’s herb shop. Help it through three practice battles. You can take a break between matches. Once Paras evolves, Cassandra gives you a Full Heal and cuts her prices in half for the rest of your adventure.
+
+Bring HM03 and the Soul Badge to the village pier. Surf south through Mossgreen Cove to reach Route 20 west of the Seafoam Islands. The return trip opens after your first crossing.
+
+To ride back onto Cycling Road, use the west exit with your Bicycle in your bag. You must have parked there at least once. The east exit takes you back toward Fuchsia on foot.
 
 ## 2.9.21 Running Shoes in Viridian City
 

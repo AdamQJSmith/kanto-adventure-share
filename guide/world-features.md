@@ -45,6 +45,10 @@ Two optional events let you meet other Kanto starters early.
 - **Squirtle at Pallet Pond.** Paid fishing rounds can bring a level-10 Squirtle into the pond. See [Pallet Pond fishing](activities.md#pallet-pond-fishing).
 - **Bulbasaur in Viridian Forest.** The gardener in Woodland Village gives a free FLOWER SPRAY. It is not a Bag item and lasts 250 steps in Viridian Forest. Talk to her again for a refill once it runs out. While it is active, each wild encounter has a 1 in 100 chance to be a level-10 Bulbasaur. After ten sprays the next chance is certain. Once you own a Bulbasaur or have the one from Cerulean, the spray calls a rare bug instead: Butterfree, Beedrill, Paras, Venonat, Scyther or Pinsir in turn. A Repel can keep these encounters away.
 
+## Flying to Laurel Town and Mossgreen Village
+
+Both towns appear on wall maps and the Town Map in your bag. Visit a town to add it to the Fly list. Regular Fly lands outside the Pokémon Center. With Free Flight unlocked, you can also steer to a safe landing spot. Look for Laurel above Route 13 and Mossgreen near the south end of Cycling Road.
+
 ## Abra Network
 
 **Category:** [Kanto Adventure].
@@ -53,7 +57,7 @@ Heal at a Pokemon Center with an Abra station or talk to the Cooltrainer beside 
 
 | Stations |
 | --- |
-| Oak's Lab, Viridian City, Pewter City, Mt. Moon, Cerulean City, Rock Tunnel, Lavender Town, Vermilion City, Celadon City, Fuchsia City, Saffron City, Cinnabar Island, Indigo Plateau, Victory Road and the Day Care Nursery |
+| Oak's Lab, Viridian City, Pewter City, Mt. Moon, Cerulean City, Rock Tunnel, Lavender Town, Vermilion City, Celadon City, Fuchsia City, Saffron City, Cinnabar Island, Indigo Plateau, Victory Road, Laurel Town, Mossgreen Village and the Day Care Nursery |
 
 ![The ABRA NETWORK list over the Viridian City Pokemon Center, with Oak's Lab highlighted and Viridian City marked CURRENT](screenshots/abra-network-destinations.png)
 

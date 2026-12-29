@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.22
+## Updating to 2.9.23
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,18 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.22.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.22** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.23.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.23** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.23 Laurel Town and the P1 Grand Prix
+
+Walk north through the red arch in the top row of fences on Route 13 to reach Laurel Town. Hitmonchan runs behind the fence, so you can keep following Route 13 if you want to come back later.
+
+**P1 Grand Prix** is on the west side of town. Bring the Primeape from the Route 7 picnic. If you haven’t caught it yet, befriend the Mankey in the blue cap, earn another Badge and return to the picnic. With all eight Badges, you can return straight away. Rebecca can help you bring Primeape out of a PC box.
+
+Only Primeape fights. Win three bouts for the belt, then visit Rebecca’s house for an optional training lesson with Anthony. You can also return to defend your title.
+
+**The Old Gym has moved from Route 5.** Cross the creek in the northeast corner of Laurel Town and follow the forest trail. You can visit the lobby before beating the League. Defeat the Elite Four and the Champion to enter the court. Your previous wins still count. You can skip the Grand Prix entirely.
 
 ## 2.9.22 Mossgreen Village
 

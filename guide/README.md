@@ -2,11 +2,21 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.22](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.23](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
 ![The opening bedroom in Kanto Adventure's colored voxel presentation, with the trainer at the blue PC](screenshots/presentation-bedroom.png)
+
+## Laurel Town and the P1 Grand Prix
+
+Walk north through the red arch in the top row of fences on Route 13 to reach Laurel Town. Hitmonchan runs behind the fence, so you can keep following Route 13 if you want to come back later.
+
+**P1 Grand Prix** is on the west side of town. Bring the Primeape from the Route 7 picnic. If you haven’t caught it yet, befriend the Mankey in the blue cap, earn another Badge and return to the picnic. With all eight Badges, you can return straight away. Rebecca can help you bring Primeape out of a PC box.
+
+Only Primeape fights. Win three bouts for the belt, then visit Rebecca’s house for an optional training lesson with Anthony. You can also return to defend your title.
+
+**The Old Gym has moved from Route 5.** Cross the creek in the northeast corner of Laurel Town and follow the forest trail. You can visit the lobby before beating the League. Defeat the Elite Four and the Champion to enter the court. Your previous wins still count. You can skip the Grand Prix entirely.
 
 ## Mossgreen Village on Route 18
 
@@ -20,7 +30,7 @@ To ride back onto Cycling Road, use the west exit with your Bicycle in your bag.
 
 ## The Old Gym and Running Shoes
 
-On Route 5, look for the wooden arrow north of the Day Care. Follow Laurel Trail across the creek to the Old Gym. You can visit the lobby and hear its story on your first trip. Beat the Elite Four and the Champion to open the court.
+Take the northeast bridge in Laurel Town on Route 13. Follow Laurel Trail to the Old Gym. You can visit the lobby and hear its story on your first trip. Beat the Elite Four and the Champion to open the court.
 
 Each leader you beat takes their type out of the draw. The lobby book tracks your wins and shows the leaders’ teams. Beat all seven types and the full draw returns. The guide on your left as you enter the court can also call in a type of your choice for that visit. Your record carries through Adventure Prestige.
 
@@ -82,6 +92,7 @@ Each section carries one of these labels.
 | Pewter City | Leaf (Pikachu's Double Kick and stat lesson) and two other specialists |
 | Vermilion City | Officer Jenny's patrol, CUT+ captain after the S.S. Anne sails, Mew truck at the harbor |
 | Route 5 | Day Care Nursery and its Abra pad |
+| Route 13 | Laurel Town, the P1 Grand Prix and the path to the Old Gym |
 | Route 12 gatehouse | Balloon Flight |
 | Route 16 and Route 18 gatehouses | Cycling Coast |
 | Summer Beach House | Classic Surf, Surf Rush and the shared surf prizes |

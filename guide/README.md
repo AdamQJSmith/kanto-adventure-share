@@ -2,15 +2,23 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.23](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.24](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
 ![The opening bedroom in Kanto Adventure's colored voxel presentation, with the trainer at the blue PC](screenshots/presentation-bedroom.png)
 
+## Kanto Masters in Saffron City
+
+After you beat the League, head to the Fighting Dojo in Saffron City. Talk to the man in the upper right corner. He’ll step aside and show you the stairs to Kanto Masters.
+
+Pick three Pokémon for a level 50 tournament. Your first pick leads. The bracket shows your path in gold, your next opponent in blue and the points you can win each round. Four wins earn the title and 18 Tournament Points. Your first title earns another 10.
+
 ## Laurel Town and the P1 Grand Prix
 
 Walk north through the red arch in the top row of fences on Route 13 to reach Laurel Town. Hitmonchan runs behind the fence, so you can keep following Route 13 if you want to come back later.
+
+To return to Laurel, use the Route 13 arch. The town is missing from the Town Map, Fly, Free Flight and the Abra Network in 2.9.24.
 
 **P1 Grand Prix** is on the west side of town. Bring the Primeape from the Route 7 picnic. If you haven’t caught it yet, befriend the Mankey in the blue cap, earn another Badge and return to the picnic. With all eight Badges, you can return straight away. Rebecca can help you bring Primeape out of a PC box.
 
@@ -25,6 +33,8 @@ On Route 18, look for the wooden pier at the bottom of Cycling Road. Face it and
 Across the creek, look for Paras by the planters outside Cassandra’s herb shop. Help it through three practice battles. You can take a break between matches. Once Paras evolves, Cassandra gives you a Full Heal and cuts her prices in half for the rest of your adventure.
 
 Bring HM03 and the Soul Badge to the village pier. Surf south through Mossgreen Cove to reach Route 20 west of the Seafoam Islands. The return trip opens after your first crossing.
+
+Once you visit Mossgreen, you can land near its Center with Free Flight. The village is missing from the Town Map, regular Fly and the Abra Network in 2.9.24.
 
 To ride back onto Cycling Road, use the west exit with your Bicycle in your bag. You must have parked there at least once. The east exit takes you back toward Fuchsia on foot.
 

@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.23
+## Updating to 2.9.24
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,18 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.23.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.23** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.24.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.24** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.24 Kanto Masters
+
+After you beat the League, head to the Fighting Dojo in Saffron City. Talk to the man in the upper right corner. He’ll step aside and show you the stairs to Kanto Masters.
+
+Pick three Pokémon for a level 50 tournament. Your first pick leads. The bracket shows your path in gold, your next opponent in blue and the points you can win each round. Four wins earn the title and 18 Tournament Points. Your first title earns another 10.
+
+Trainers now consider type matchups, status conditions and setup moves. If you trained Primeape after the P1 Grand Prix, it keeps the Attack bonus in the tournament.
+
+The reception desk and arena have new 3D details. Classic mode keeps the original sprites. The clerk on the right takes you straight to prizes. If a result fails to save, you can retry without fighting the match again.
 
 ## 2.9.23 Laurel Town and the P1 Grand Prix
 

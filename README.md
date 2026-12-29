@@ -4,15 +4,15 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.23 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.23/Kanto-Adventure-2.9.23.zip)** · [Windows engine v0.4.21](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.23)
+**[Download Kanto Adventure 2.9.24 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.24/Kanto-Adventure-2.9.24.zip)** · [Windows engine v0.4.21](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.24)
 
-Download **Kanto-Adventure-2.9.23.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.24.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.22**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.23** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.23**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.24** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
@@ -20,9 +20,19 @@ On **2.7.0** or a test copy that cannot find the update, follow the [manual upda
 
 1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.23.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.24.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.23**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.24**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.24
+
+After you beat the League, head to the Fighting Dojo in Saffron City. Talk to the man in the upper right corner. He’ll step aside and show you the stairs to Kanto Masters.
+
+Pick three Pokémon for a level 50 tournament. Your first pick leads. The bracket shows your path in gold, your next opponent in blue and the points you can win each round. Four wins earn the title and 18 Tournament Points. Your first title earns another 10.
+
+Trainers now consider type matchups, status conditions and setup moves. If you trained Primeape after the P1 Grand Prix, it keeps the Attack bonus in the tournament.
+
+The reception desk and arena have new 3D details. Classic mode keeps the original sprites. The clerk on the right takes you straight to prizes. If a result fails to save, you can retry without fighting the match again.
 
 ## What's new in 2.9.23
 

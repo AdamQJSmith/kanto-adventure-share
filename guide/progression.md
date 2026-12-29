@@ -112,13 +112,13 @@ CUT+ is Bug type with 55 power, 100 accuracy and 30 PP. The lesson is per Pokemo
 
 ## Kanto Masters tournament
 
-[Kanto Adventure] Become Champion, then visit the guard in the side corridor of the Saffron Fighting Dojo. He steps aside to reveal the stairs to the registration desk.
+[Kanto Adventure] Become Champion, then visit the guard in the side corridor of the Saffron Fighting Dojo. He steps aside to reveal the stairs. Register at the left desk or talk to the clerk on the right to trade points for prizes.
 
 ![Kanto Masters signup listing both cups, rules, upgrades, prize counter, records and Leave](screenshots/masters-signup.png)
 
 **Entering.** Choose three different party Pokemon and a cup. STANDARD leaves out Mew, Mewtwo and the legendary birds. OPEN allows them. Entry is free.
 
-**The bracket.** You and fifteen opponents drawn from post-League guests make sixteen entrants. Red is a separate opponent even if your name is Red. TESS from the Abra Network can appear too. Your entry shows your name. It shows YOU instead if your name is Red or blank. Your portrait wears your current Normal, Rocket or Police uniform.
+**The bracket.** You and fifteen opponents drawn from post-League guests make sixteen entrants. Red is a separate opponent even if your name is Red. TESS from the Abra Network can appear too. Your entry shows your name. It shows YOU instead if your name is Red or blank. Your portrait wears your current outfit. Gold marks your path and blue marks the next opponent. The entry desk shows how many points you can win in that round.
 
 **Battles.** Every Pokemon battles at level 50. HP, PP and status reset each round. There are no Bag items, experience or blackouts. Your real party never changes. Four wins take the title.
 
@@ -130,7 +130,7 @@ CUT+ is Bug type with 55 power, 100 accuracy and 30 PP. The lesson is per Pokemo
 | Final win | 10 |
 | First title ever | 10 more |
 
-A loss ends the entry. Withdrawing is always an explicit choice. SAVE AND SUSPEND keeps the bracket for later. Closing the game during a pending battle replays that round. A failed save before a round means the battle does not start.
+A loss ends the entry. Withdrawing is always an explicit choice. SAVE AND SUSPEND keeps the bracket for later. Closing the game during a pending battle replays that round. A failed save before a round means the battle does not start. If saving the result fails, choose Yes to try again. Choosing No leaves the round available to replay.
 
 | Prize counter | Cost |
 | --- | --- |

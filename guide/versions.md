@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.27
+## Updating to 2.9.28
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.27.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.27** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.28.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.28** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.28 Towns and Code Discs
+
+You now stop in front of Finn and June when you walk up to them. Face them and press A to talk. If you load a save on their spot, step away to let them appear. After your eighth Badge, look for June in the Indigo Plateau lobby.
+
+- In 3D, the ground meets the base of Pokémon Tower on both sides. Lavender’s flowers sit in window boxes. Town paths stay clear and wildflowers still grow in the fields. Classic mode keeps its original tiles.
+- All 20 loose Code Discs have moved off the main paths. You keep every disc you already found. Look west of Lavender’s Pokémon Center for TELEPORT.
+- On Route 19, you can talk to Jigglypuff without picking up the Surfboard disc first. The League disc is along the east wall of the Indigo Plateau lobby after you become Champion.
 
 ## 2.9.27 Gameplay fixes
 

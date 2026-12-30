@@ -34,26 +34,26 @@ Coordinates are native, zero-based overworld cells. Pickups use real maps. Wild 
 | Disc | Existing feature | Source | Cell |
 | --- | --- | --- | --- |
 | 01 | NO BATTLES | First PC flight rescue | Bill |
-| 02 | WALL WALK | Rock Tunnel B1F, northeast alcove | 35,4 |
-| 03 | TELEPORT | Lavender Town, southwest corner | 2,15 |
-| 04 | INFINITE PP | Route 12 Super Rod house | 6,5 |
-| 05 | MAX COINS | Celadon Game Corner, east aisle | 18,8 |
-| 06 | MAX MONEY | Rocket Hideout B4F, office corner | 12,3 |
-| 07 | SAFARI TIME | Fuchsia City, west of zoo | 14,9 |
-| 08 | SAFARI BALL | Safari Zone Center, northwest clearing | 5,3 |
-| 09 | PP UP x99 | Safari Secret House | 5,4 |
-| 10 | USE SURFBOARD | Route 19, north beach | 12,6 |
-| 11 | TEACH MOVE | Silph Co. 7F, southeast office | 20,16 |
-| 12 | STEAL TRAINER | Silph Co. 11F, inner office | 11,11 |
-| 13 | BURN FOE | Cinnabar Gym, northwest room | 4,4 |
-| 14 | INFINITE HP | Pokemon Mansion B1F, northeast lab | 21,3 |
-| 15 | RARE CANDY | Seafoam Islands B4F, northern island | 9,1 |
-| 16 | WILD PICK | Power Plant, northwest generator room | 2,10 |
-| 17 | ALL BADGES | Victory Road 3F, northeast ledge | 27,4 |
-| 18 | DV / EV EDITOR | Indigo Plateau entrance, after Champion | 9,6 |
-| 19 | MASTER BALL | Cerulean Cave 2F, northern maze | 17,1 |
-| 20 | ONE HIT KO | Cerulean Cave 1F, northeast ledge | 27,2 |
-| 21 | GIVE ITEM | Cerulean Cave B1F, eastern shore | 25,5 |
+| 02 | WALL WALK | Rock Tunnel B1F, northeast alcove | 37,2 |
+| 03 | TELEPORT | Lavender Town, west of the Pokémon Center | 1,2 |
+| 04 | INFINITE PP | Route 12 Super Rod house | 6,1 |
+| 05 | MAX COINS | Celadon Game Corner, east aisle | 19,8 |
+| 06 | MAX MONEY | Rocket Hideout B4F, office corner | 15,2 |
+| 07 | SAFARI TIME | Fuchsia City, grass by the zoo | 16,10 |
+| 08 | SAFARI BALL | Safari Zone Center, northwest clearing | 2,1 |
+| 09 | PP UP x99 | Safari Secret House | 5,2 |
+| 10 | USE SURFBOARD | Route 19, east edge of the beach | 13,11 |
+| 11 | TEACH MOVE | Silph Co. 7F, southeast office | 18,13 |
+| 12 | STEAL TRAINER | Silph Co. 11F, inner office | 12,5 |
+| 13 | BURN FOE | Cinnabar Gym, northwest room | 5,2 |
+| 14 | INFINITE HP | Pokemon Mansion B1F, northeast lab | 20,1 |
+| 15 | RARE CANDY | Seafoam Islands B4F, northern island | 10,2 |
+| 16 | WILD PICK | Power Plant, northwest generator room | 1,7 |
+| 17 | ALL BADGES | Victory Road 3F, northeast ledge | 25,4 |
+| 18 | DV / EV EDITOR | Indigo Plateau lobby, east wall after Champion | 15,9 |
+| 19 | MASTER BALL | Cerulean Cave 2F, east maze | 27,11 |
+| 20 | ONE HIT KO | Cerulean Cave 1F, northeast ledge | 25,0 |
+| 21 | GIVE ITEM | Cerulean Cave B1F, eastern shore | 25,6 |
 
 Surfboard still requires its own field conditions outside Bill's PC. NO BATTLES affects random encounters, not trainer challenges. Generated Code Discs are excluded from GIVE ITEM. Newly unlocked actions keep their original menus and rules.
 

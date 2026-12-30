@@ -2,7 +2,7 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.25](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.26](../README.md#download) with Gen1Recomp v0.4.21 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
@@ -28,7 +28,9 @@ Only Primeape fights. Win three bouts for the belt, then visit Rebecca’s house
 
 ## Mossgreen Village on Route 18
 
-On Route 18, look for the wooden pier at the bottom of Cycling Road. Face it and choose **Park Bike**. From Fuchsia, you can walk to the green leaf sign just east of the gatehouse. Both paths meet before the first of three trainers.
+From Cycling Road, enter the Route 18 gatehouse and walk south across the red mat beside the green leaf sign. From Fuchsia, head west along Route 18. Just before the gatehouse, turn south at the leaf sign beside the Bird Keeper. Follow the dirt path left along the bottom of the tall grass, then head south through the trees.
+
+Both paths meet before the first trainer. Beat all three trainers to reach Mossgreen Village.
 
 Across the creek, look for Paras by the planters outside Cassandra’s herb shop. Help it through three practice battles. You can take a break between matches. Once Paras evolves, Cassandra gives you a Full Heal and cuts her prices in half for the rest of your adventure.
 
@@ -36,7 +38,7 @@ Bring HM03 and the Soul Badge to the village pier. Surf south through Mossgreen 
 
 After your first visit, you can fly to Mossgreen’s Pokémon Center. Heal there or speak to the trainer beside Abra to register the teleport pad.
 
-To ride back onto Cycling Road, use the west exit with your Bicycle in your bag. You must have parked there at least once. The east exit takes you back toward Fuchsia on foot.
+On the way back, take the west fork across the bridge for the gatehouse or the east fork for Fuchsia. You only need a Bicycle to ride west from the gatehouse onto Cycling Road.
 
 ## The Old Gym and Running Shoes
 

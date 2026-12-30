@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.25
+## Updating to 2.9.26
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.25.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.25** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.26.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.26** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.26 Two paths to Mossgreen and a clearer Town Map
+
+From Cycling Road, enter the Route 18 gatehouse and walk south across the red mat beside the leaf sign. From Fuchsia City, head west along Route 18. Just before the gatehouse, turn south at the leaf sign beside the Bird Keeper. Follow the dirt path left along the bottom of the tall grass, then head south through the trees.
+
+Both paths meet before the first of three trainers. On your way back, take the west fork for the gatehouse or the east fork for the grass near Fuchsia. You can ride the full length of Cycling Road without turning off for Mossgreen.
+
+The Town Map in Key Items, the maps on walls and the Fly menu now show the terrain from Free Flight. Look for the red and white marker to find yourself. The selected stop lights up in gold. On the Fly map, dimmed towns are still locked.
 
 ## 2.9.25 Travel to Laurel Town and Mossgreen Village
 
@@ -42,6 +50,8 @@ Only Primeape fights. Win three bouts for the belt, then visit Rebecca’s house
 **The Old Gym has moved from Route 5.** Cross the creek in the northeast corner of Laurel Town and follow the forest trail. You can visit the lobby before beating the League. Defeat the Elite Four and the Champion to enter the court. Your previous wins still count. You can skip the Grand Prix entirely.
 
 ## 2.9.22 Mossgreen Village
+
+**The entrance moved in 2.9.26.** See the [current directions](README.md#mossgreen-village-on-route-18).
 
 On Route 18, look for the wooden pier at the bottom of Cycling Road. Face it and choose **Park Bike**. From Fuchsia, you can walk to the green leaf sign just east of the gatehouse. Both paths meet before the first of three trainers.
 

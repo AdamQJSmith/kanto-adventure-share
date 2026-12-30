@@ -47,7 +47,11 @@ Two optional events let you meet other Kanto starters early.
 
 ## Flying to Laurel Town and Mossgreen Village
 
-Both towns appear on wall maps and the Town Map in your bag. Visit a town to add it to the Fly list. Regular Fly lands outside the Pokémon Center. With Free Flight unlocked, you can also steer to a safe landing spot. Look for Laurel above Route 13 and Mossgreen near the south end of Cycling Road.
+From Cycling Road, enter the Route 18 gatehouse and walk south across the red mat beside the leaf sign. From Fuchsia City, head west along Route 18. Just before the gatehouse, turn south at the leaf sign beside the Bird Keeper. Follow the dirt path left along the bottom of the tall grass, then head south through the trees.
+
+Both paths meet before the first of three trainers. On your way back, take the west fork for the gatehouse or the east fork for the grass near Fuchsia.
+
+Wall maps, the Town Map in your bag and the Fly menu now use the terrain from Free Flight. Visit a town to add it to the Fly list. Regular Fly lands outside the Pokémon Center. With Free Flight unlocked, you can also steer to a safe landing spot. Look for Laurel above Route 13 and Mossgreen near the south end of Cycling Road.
 
 ## Abra Network
 

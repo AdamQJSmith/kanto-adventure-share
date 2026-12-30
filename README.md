@@ -4,25 +4,36 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.26 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.26/Kanto-Adventure-2.9.26.zip)** · [Windows engine v0.4.21](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.26)
+**[Download Kanto Adventure 2.9.27 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.27/Kanto-Adventure-2.9.27.zip)** · [Windows engine v0.4.26](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.26/gen1recomp-0.4.26-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.27)
 
-Download **Kanto-Adventure-2.9.26.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.27.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.25**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.26** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.26**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.27** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
 ## Install on Windows
 
-1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
+1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.26/gen1recomp-0.4.26-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.26.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.27.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.26**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.27**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.27
+
+Fishing fights and Cycling Coast rides now pause when you switch windows. If you switch just as you finish Bill’s rescue flight, you still get the reward.
+
+- You can put an unread Code Disc in the PC and take it back out.
+- GameShark checks for room in the Bag and keeps the correct count when you have more than 99 of an item. Infinite PP now respects PP Ups in battle.
+- Starting a new game clears the previous save’s Abra station from Oak’s Lab.
+- The Laurel cook, Mossgreen herb shop and Primeape’s trainer turn you away during a Team Rocket quota run.
+- The modern party and Pokédex screens show sprites from installed sprite mods.
+- Wide 3D views reuse the shadow map to reduce work on each frame.
 
 ## What's new in 2.9.26
 

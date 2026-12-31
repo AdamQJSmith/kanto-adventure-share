@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.28
+## Updating to 2.9.29
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,17 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.28.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.28** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.29.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.29** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.29 Town streets and the League approach
+
+In 3D, paving now reaches the walls between buildings in Celadon and follows the curbs through Saffron. The grass lines up on both sides of the Route 7 gate.
+
+- Woodland Village has grass under the trees and flowers by the windows. The paths stay clear.
+- The stone path from Route 23 continues into Indigo Plateau, with gold edging beside the statues.
+
+Classic mode keeps its original tiles. You can continue from your existing save.
 
 ## 2.9.28 Towns and Code Discs
 

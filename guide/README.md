@@ -2,7 +2,7 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.29](../README.md#download) with Gen1Recomp v0.4.29 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.30](../README.md#download) with Gen1Recomp v0.4.31 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
@@ -22,7 +22,11 @@ After your first visit, you can fly to Laurel’s Pokémon Center. Heal there or
 
 **P1 Grand Prix** is on the west side of town. Bring the Primeape from the Route 7 picnic. If you haven’t caught it yet, befriend the Mankey in the blue cap, earn another Badge and return to the picnic. With all eight Badges, you can return straight away. Rebecca can help you bring Primeape out of a PC box.
 
-Only Primeape fights. Win three bouts for the belt, then visit Rebecca’s house for an optional training lesson with Anthony. You can also return to defend your title.
+Only Primeape fights. Win three bouts for the belt. You can return to defend your title.
+
+After your first win, visit Rebecca’s house in Laurel Town. Leave Primeape with Anthony for 120 steps, then pick it up by the punching bags. The lesson is free. If you stop early, your steps still count.
+
+The championship belt on the stats screen marks the Pokémon that completed the lesson. It gains **10% Attack** and **5% Speed** and takes no recoil from Submission. The bonuses carry over when you take it through Adventure Prestige, even while it’s a Mankey. If it already finished training in an earlier version, the new bonuses apply automatically.
 
 **The Old Gym has moved from Route 5.** Cross the creek in the northeast corner of Laurel Town and follow the forest trail. You can visit the lobby before beating the League. Defeat the Elite Four and the Champion to enter the court. Your previous wins still count. You can skip the Grand Prix entirely.
 

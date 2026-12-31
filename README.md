@@ -4,25 +4,33 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.29 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.29/Kanto-Adventure-2.9.29.zip)** · [Windows engine v0.4.29](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.29/gen1recomp-0.4.29-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.29)
+**[Download Kanto Adventure 2.9.30 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.30/Kanto-Adventure-2.9.30.zip)** · [Windows engine v0.4.31](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.30)
 
-Download **Kanto-Adventure-2.9.29.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.30.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.28**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.29** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.29**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.30** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
 ## Install on Windows
 
-1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.29/gen1recomp-0.4.29-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
+1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.29.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.30.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.29**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.30**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.30
+
+Primeape earns **+10% Attack** and **+5% Speed** after completing Anthony’s footwork lesson in Laurel Town. Submission no longer hurts the trained Pokémon. Look for the championship belt on its stats screen.
+
+If Primeape has already finished training, load your usual save. The new bonuses automatically replace the old +5 Attack, even if Primeape is in the PC or competing in Kanto Masters.
+
+If you bring your champion through Adventure Prestige, it keeps the training as a level 5 Mankey and when it evolves again.
 
 ## What's new in 2.9.29
 
@@ -76,7 +84,7 @@ After you beat the League, head to the Fighting Dojo in Saffron City. Talk to th
 
 Pick three Pokémon for a level 50 tournament. Your first pick leads. The bracket shows your path in gold, your next opponent in blue and the points you can win each round. Four wins earn the title and 18 Tournament Points. Your first title earns another 10.
 
-Trainers now consider type matchups, status conditions and setup moves. If you trained Primeape after the P1 Grand Prix, it keeps the Attack bonus in the tournament.
+Trainers now consider type matchups, status conditions and setup moves. If you trained Primeape after the P1 Grand Prix, it keeps both stat bonuses and its recoil-free Submission in the tournament.
 
 The reception desk and arena have new 3D details. Classic mode keeps the original sprites. The clerk on the right takes you straight to prizes. If a result fails to save, you can retry without fighting the match again.
 
@@ -86,7 +94,11 @@ Walk north through the red arch in the top row of fences on Route 13 to reach La
 
 **P1 Grand Prix** is on the west side of town. Bring the Primeape from the Route 7 picnic. If you haven’t caught it yet, befriend the Mankey in the blue cap, earn another Badge and return to the picnic. With all eight Badges, you can return straight away. Rebecca can help you bring Primeape out of a PC box.
 
-Only Primeape fights. Win three bouts for the belt, then visit Rebecca’s house for an optional training lesson with Anthony. You can also return to defend your title.
+Only Primeape fights. Win three bouts for the belt. You can return to defend your title.
+
+After your first win, visit Rebecca’s house in Laurel Town. Leave Primeape with Anthony for 120 steps, then pick it up by the punching bags. The lesson is free. If you stop early, your steps still count.
+
+The championship belt on the stats screen marks the Pokémon that completed the lesson. It gains **10% Attack** and **5% Speed** and takes no recoil from Submission. The bonuses carry over when you take it through Adventure Prestige, even while it’s a Mankey. If it already finished training in an earlier version, the new bonuses apply automatically.
 
 **The Old Gym has moved from Route 5.** Cross the creek in the northeast corner of Laurel Town and follow the forest trail. You can visit the lobby before beating the League. Defeat the Elite Four and the Champion to enter the court. Your previous wins still count. You can skip the Grand Prix entirely.
 

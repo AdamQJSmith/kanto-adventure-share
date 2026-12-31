@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.29
+## Updating to 2.9.30
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.29.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.29** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.30.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.30** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.30 P1 Champion
+
+Primeape earns **+10% Attack** and **+5% Speed** after completing Anthony’s footwork lesson in Laurel Town. Submission no longer hurts the trained Pokémon. Look for the championship belt on its stats screen.
+
+If Primeape has already finished training, load your usual save. The new bonuses automatically replace the old +5 Attack, even if Primeape is in the PC or competing in Kanto Masters.
+
+If you bring your champion through Adventure Prestige, it keeps the training as a level 5 Mankey and when it evolves again.
 
 ## 2.9.29 Town streets and the League approach
 

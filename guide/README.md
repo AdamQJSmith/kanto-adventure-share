@@ -2,7 +2,7 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.33](../README.md#download) with Gen1Recomp v0.4.35 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.34](../README.md#download) with Gen1Recomp v0.4.35 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
@@ -13,6 +13,18 @@ Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmit
 After you beat the League, head to the Fighting Dojo in Saffron City. Talk to the man in the upper right corner. He’ll step aside and show you the stairs to Kanto Masters.
 
 Pick three Pokémon for a level 50 tournament. Your first pick leads. The bracket shows your path in gold, your next opponent in blue and the points you can win each round. Four wins earn the title and 18 Tournament Points. Your first title earns another 10.
+
+## Roof View in 2.9.34
+
+When you walk behind a building, the 3D camera now stays at your chosen angle. Only the part of the roof covering you or your partner fades. This works at 1× and at higher speeds, including 4×.
+
+Choose **Options → Display → World View → Roof View** to switch between three settings.
+
+- **Cutaway** keeps you and your partner visible through the roof. This is the default.
+- **Classic** keeps the camera steady and the roof solid. Turn on **Silhouettes** to see outlines behind buildings.
+- **Adaptive** tilts the camera overhead and eases back as you leave. Speeding up the game keeps the camera movement smooth.
+
+Your existing save, camera angle and Silhouettes setting carry over.
 
 ## Vermilion Bay and the Coast Pass in 2.9.33
 

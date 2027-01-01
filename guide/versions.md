@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.33
+## Updating to 2.9.34
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,20 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.33.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.33** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.34.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.34** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.34 Roof View
+
+When you walk behind a building, the 3D camera now stays at your chosen angle. Only the part of the roof covering you or your partner fades. This works at 1× and at higher speeds, including 4×.
+
+Choose **Options → Display → World View → Roof View** to switch between three settings.
+
+- **Cutaway** keeps you and your partner visible through the roof. This is the default.
+- **Classic** keeps the camera steady and the roof solid. Turn on **Silhouettes** to see outlines behind buildings.
+- **Adaptive** tilts the camera overhead and eases back as you leave. Speeding up the game keeps the camera movement smooth.
+
+Your existing save, camera angle and Silhouettes setting carry over.
 
 ## 2.9.33 Vermilion Bay and the Coast Pass
 

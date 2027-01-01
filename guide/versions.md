@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.30
+## Updating to 2.9.31
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,16 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.30.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.30** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.31.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.31** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.31 Porta Vista and Pokémon Land
+
+After you beat Lt. Surge and the S.S. Anne leaves Vermilion, walk to the end of its pier. The red ferry takes you to **Porta Vista** for free. You can also Surf there from the striped buoy south of the green-roofed house.
+
+Ride through **Pokémon Land** with your partner, help Horsea protect the reef or catch the evening ferry to Maiden’s Peak. You can do these in any order.
+
+The island has a Pokémon Center, a Fly stop and an Abra connection. We also reshaped the cliffs, ledges and cave entrances around Kanto in 3D mode.
 
 ## 2.9.30 P1 Champion
 

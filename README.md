@@ -4,25 +4,33 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.30 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.30/Kanto-Adventure-2.9.30.zip)** · [Windows engine v0.4.31](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.30)
+**[Download Kanto Adventure 2.9.31 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.31/Kanto-Adventure-2.9.31.zip)** · [Windows engine v0.4.35](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.31)
 
-Download **Kanto-Adventure-2.9.30.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.31.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.29**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.30** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.30**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.31** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
 ## Install on Windows
 
-1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
+1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.30.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.31.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.30**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.31**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.31
+
+After you beat Lt. Surge and the S.S. Anne leaves Vermilion, walk to the end of its pier. The red ferry takes you to **Porta Vista** for free. You can also Surf there from the striped buoy south of the green-roofed house.
+
+Ride through **Pokémon Land** with your partner, help Horsea protect the reef or catch the evening ferry to Maiden’s Peak. You can do these in any order.
+
+The island has a Pokémon Center, a Fly stop and an Abra connection. We also reshaped the cliffs, ledges and cave entrances around Kanto in 3D mode.
 
 ## What's new in 2.9.30
 

@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.32
+## Updating to 2.9.33
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,18 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.32.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.32** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.33.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.33** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.33 Vermilion Bay and the Coast Pass
+
+**The Coast Pass** opens up six ports and ten island stops. After you beat Lt. Surge and the S.S. Anne leaves, take the ferry from Vermilion to Porta Vista. Help Horsea save the reef. A sailor will stamp your pass for free trips to places you’ve visited. If you finished the rescue in an earlier version, talk to the crew to get credit.
+
+**Vermilion Bay** now connects to Porta Vista by Surf. Follow the channel lights under the Route 15 bridge and turn east at the gold buoy. Watch for the rescue flag off the shipping lane, try the fishing cove or follow the lighthouse boat. You can still face all ten trainers on the bridge.
+
+**Battle Rules** now includes Medium, Hard and Expert. Easy keeps the original difficulty. Turn on Level Lock separately to cap your team at the next story opponent’s level. Find both settings under **Options → Battle → Battle Rules**.
+
+Partners step onto dry land after Surf and leave the boarding ramp clear. Classic mode keeps the sprites.
 
 ## 2.9.32 Around Kanto
 

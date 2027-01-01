@@ -2,7 +2,7 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.32](../README.md#download) with Gen1Recomp v0.4.35 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.33](../README.md#download) with Gen1Recomp v0.4.35 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
@@ -13,6 +13,18 @@ Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmit
 After you beat the League, head to the Fighting Dojo in Saffron City. Talk to the man in the upper right corner. He’ll step aside and show you the stairs to Kanto Masters.
 
 Pick three Pokémon for a level 50 tournament. Your first pick leads. The bracket shows your path in gold, your next opponent in blue and the points you can win each round. Four wins earn the title and 18 Tournament Points. Your first title earns another 10.
+
+## Vermilion Bay and the Coast Pass in 2.9.33
+
+**The Coast Pass** opens up six ports and ten island stops. After you beat Lt. Surge and the S.S. Anne leaves, take the ferry from Vermilion to Porta Vista. Help Horsea save the reef. A sailor will stamp your pass for free trips to places you’ve visited. If you finished the rescue in an earlier version, talk to the crew to get credit.
+
+**Vermilion Bay** now connects to Porta Vista by Surf. Follow the channel lights under the Route 15 bridge and turn east at the gold buoy. Watch for the rescue flag off the shipping lane, try the fishing cove or follow the lighthouse boat. You can still face all ten trainers on the bridge.
+
+**Battle Rules** now includes Medium, Hard and Expert. Easy keeps the original difficulty. Turn on Level Lock separately to cap your team at the next story opponent’s level. Find both settings under **Options → Battle → Battle Rules**.
+
+Partners step onto dry land after Surf and leave the boarding ramp clear. Classic mode keeps the sprites.
+
+See [where to board](tideways.md#places-to-board) and [how Level Lock works](progression.md#battle-rules).
 
 ## Around Kanto in 2.9.32
 
@@ -29,13 +41,15 @@ Classic mode keeps the original sprites.
 Beat Lt. Surge in Vermilion, then take either route to the island.
 
 1. **Ferry**. Once the S.S. Anne has sailed, walk south past the sailor to the end of its pier. Face the red boat, press **A** and choose **Sail**. The crossing is free.
-2. **Surf**. With HM03 and the Soul Badge, head south from the green-roofed house in Vermilion. Use the striped buoy with the yellow flag, then follow the pale water east to the beach. This route works while the S.S. Anne is still in port.
+2. **Surf**. With HM03 and the Soul Badge, head south from the green-roofed house in Vermilion. Follow the [marked channel through Vermilion Bay](tideways.md#surf-to-porta-vista) to the beach. This route works while the S.S. Anne is still in port.
 
 **Pokémon Land** is on the west side. Bring your partner in your party. Guide them onto the red pad, press **A** to switch back and pull the lever from below. Tap **Up** or **Down** to jump for tickets. Collect two to reach the Ferris wheel and check it for a Lemonade. Get all four and check the wheel again for a Rare Candy. Each prize is available once. Replays run faster and the ticket positions can change.
 
 **Porta Vista** is east of the park. Follow the beach if you want to skip the ride. Talk to Horsea on the southern pier and show the ink to Nastina at the red booth to start the rescue. If you leave the skiff early, return to Horsea to try again.
 
-The western captain takes you back to Vermilion. The eastern captain offers two sailings to Maiden’s Peak. Choose **Sail at Dusk** for the lanterns. You can Fly back to Porta Vista after your first visit. Heal at the Pokémon Center or talk to the trainer beside Abra to unlock the warp.
+The western captain can take you back to Vermilion at any time. Take the ferry from Vermilion to Porta Vista and finish the reef rescue to earn a **Coast Pass**. The crew will take you back to [ports and islands you’ve visited](tideways.md#coast-pass) for free.
+
+The eastern captain offers two sailings to Maiden’s Peak. Choose **Sail at Dusk** for the lanterns. You can Fly back to Porta Vista after your first visit. Heal at the Pokémon Center or talk to the trainer beside Abra to unlock the warp.
 
 ## Laurel Town and the P1 Grand Prix
 

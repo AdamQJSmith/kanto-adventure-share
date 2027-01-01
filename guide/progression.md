@@ -20,7 +20,22 @@ The full reference is [MOVES.md](moves.md).
 
 ![The Learn screen with SolarBeam selected, showing 120 power, 100% accuracy and 10/10 PP. Classic and Modern menus draw it the same way.](screenshots/move-details-classic.png)
 
-Opponent advanced-HM rules are optional and start OFF. OFF keeps trainers' ordinary move sets. ON lets selected trainers use advanced HM lessons. A battle or run keeps the rules it started with, so a change applies from the next one.
+## Battle Rules
+
+Open **Options > Battle > Battle Rules** or ask a Gym or League guide. Your choices stay with the save. Finish an active battle, League run or tournament before changing them.
+
+| Difficulty | What changes |
+| --- | --- |
+| Easy | Original teams and tactics. This is the default for new and existing saves. |
+| Medium | Same teams. Opponents consider type matchups and avoid wasting turns on status moves. |
+| Hard | Eligible trainers get better move coverage. Bosses can bring one more Pokémon. |
+| Expert | Bosses can bring up to two more Pokémon. Some route trainers get backup too. Opponents look for knockouts and chances to heal. |
+
+Each team still has at most six Pokémon. Wild encounters and the Pokémon you can catch stay the same.
+
+**Level Lock** starts off and works with every difficulty. The menu shows the next story opponent and the level of their strongest Pokémon. Battle experience, Rare Candies and Day Care training stop at that level. A blocked candy stays in the Bag. Already stronger Pokémon battle at the limit and keep their earned levels outside battle. An optional boss or a Gym you take out of order uses its own team's highest level. Winning the League lifts the cap. Prestige starts the progression again.
+
+**Opponent HMs** starts off. You can allow advanced HM lessons separately for Gym battles, rematches, the League and Kanto Masters. Your own Pokémon keep their lessons.
 
 ## Bottle Caps and independent DVs
 

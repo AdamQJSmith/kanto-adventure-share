@@ -4,15 +4,15 @@ Play through Kanto with one of five partners, explore new routes at sea and buil
 
 ## Download
 
-**[Download Kanto Adventure 2.9.32 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.32/Kanto-Adventure-2.9.32.zip)** · [Windows engine v0.4.35](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.32)
+**[Download Kanto Adventure 2.9.33 for Gen1Recomp](https://github.com/AdamQJSmith/kanto-adventure-share/releases/download/v2.9.33/Kanto-Adventure-2.9.33.zip)** · [Windows engine v0.4.35](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-windows.zip) · [Release notes](https://github.com/AdamQJSmith/kanto-adventure-share/releases/tag/v2.9.33)
 
-Download **Kanto-Adventure-2.9.32.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
+Download **Kanto-Adventure-2.9.33.zip** and leave it zipped. The mod download contains neither the engine nor a ROM.
 
 ### Updating an existing game
 
 1. Save, close the game and [back up your whole profile](guide/moving-saves.md#back-up-the-whole-profile), including the saves folder and `options.lua`.
-2. On **2.8.0** or **2.9.0 through 2.9.31**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
-3. Restart when prompted. Check that **Kanto Adventure 2.9.32** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
+2. On **2.8.0** or **2.9.0 through 2.9.32**, open **gen1recomp.exe**. Go to **Mods → Check for updates**. Select **Kanto Adventure** and choose **Update**.
+3. Restart when prompted. Check that **Kanto Adventure 2.9.33** is enabled for Yellow. Open your usual save. If the **Load Report** only lists the version change, press **A** to continue. Check your party and progress before saving.
 
 On **2.7.0** or a test copy that cannot find the update, follow the [manual update instructions](guide/versions.md#manual-update). The mod updater leaves the engine and ROM alone.
 
@@ -20,9 +20,19 @@ On **2.7.0** or a test copy that cannot find the update, follow the [manual upda
 
 1. Extract the [Gen1Recomp Windows ZIP](https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-windows.zip) into a fresh folder. Open **gen1recomp-win64** and run **gen1recomp.exe**.
 2. Select **Yellow**. Use **Import ROM** to choose your own English Pokémon Yellow ROM if prompted.
-3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.32.zip**.
+3. Open **Mods → Import mod .zip** and select **Kanto-Adventure-2.9.33.zip**.
 4. On **Kanto Adventure**, select **Enable for games** and turn on **Yellow**. Keep separate copies of bundled mods disabled.
-5. Apply changes and restart if prompted. Confirm the mod shows **2.9.32**, select **Yellow** and press **Play**.
+5. Apply changes and restart if prompted. Confirm the mod shows **2.9.33**, select **Yellow** and press **Play**.
+
+## What's new in 2.9.33
+
+**The Coast Pass** opens up six ports and ten island stops. After you beat Lt. Surge and the S.S. Anne leaves, take the ferry from Vermilion to Porta Vista. Help Horsea save the reef. A sailor will stamp your pass for free trips to places you’ve visited. If you finished the rescue in an earlier version, talk to the crew to get credit.
+
+**Vermilion Bay** now connects to Porta Vista by Surf. Follow the channel lights under the Route 15 bridge and turn east at the gold buoy. Watch for the rescue flag off the shipping lane, try the fishing cove or follow the lighthouse boat. You can still face all ten trainers on the bridge.
+
+**Battle Rules** now includes Medium, Hard and Expert. Easy keeps the original difficulty. Turn on Level Lock separately to cap your team at the next story opponent’s level. Find both settings under **Options → Battle → Battle Rules**.
+
+Partners step onto dry land after Surf and leave the boarding ramp clear. Classic mode keeps the sprites.
 
 ## What's new in 2.9.32
 

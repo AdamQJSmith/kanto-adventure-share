@@ -2,7 +2,7 @@
 
 Kanto Adventure is one Gen1Recomp overhaul for Pokemon Yellow. The whole Kanto story is still there from Pallet Town to the Hall of Fame. Around it the mod adds a partner of your choice, minigames that train that partner, breeding, travel, tournaments, rematches, prestige and a fresh look for the world.
 
-Use [Kanto Adventure 2.9.31](../README.md#download) with Gen1Recomp v0.4.35 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
+Use [Kanto Adventure 2.9.32](../README.md#download) with Gen1Recomp v0.4.35 on Windows. Some screenshots show 2.7.0. Read [Version history and migration](versions.md) before moving a save.
 
 Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmithPlays) and his team and uses two specific references from it. See the [Yellow Legacy acknowledgement](#yellow-legacy-acknowledgement).
 
@@ -13,6 +13,16 @@ Kanto Adventure is inspired by Pokemon Yellow Legacy from Patrick Smith (TheSmit
 After you beat the League, head to the Fighting Dojo in Saffron City. Talk to the man in the upper right corner. He’ll step aside and show you the stairs to Kanto Masters.
 
 Pick three Pokémon for a level 50 tournament. Your first pick leads. The bracket shows your path in gold, your next opponent in blue and the points you can win each round. Four wins earn the title and 18 Tournament Points. Your first title earns another 10.
+
+## Around Kanto in 2.9.32
+
+Follow the water through **Diglett Valley** as the bridge clears. At **Flint Mill**, watch the belt start turning when you open the gates. Head out to **Beacon Reef** to see the ferry return, or follow a lantern upstream at **Maiden’s Peak**.
+
+The dials in **Pokémopolis** cast shadows as they turn. In the **workrooms**, you can see how the medicine, lanterns and woodwork come together.
+
+Look for wet footprints at **A.J.’s yard**, a clue at the **Route 7 picnic** and a gust of wind at **Pidgey Post**. We also updated the practice garden in **Mossgreen**, the walk into **Kanto Masters** and the championship banner in **Laurel Town**.
+
+Classic mode keeps the original sprites.
 
 ## Porta Vista and Pokémon Land
 

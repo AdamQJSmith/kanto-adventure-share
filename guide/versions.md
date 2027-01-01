@@ -1,6 +1,6 @@
 # Version history and migration
 
-## Updating to 2.9.31
+## Updating to 2.9.32
 
 Start with the [download and update instructions](../README.md#updating-an-existing-game). Kanto Adventure keeps the same mod ID, `DRAMALESS_SHAPE`, and uses your existing save slots.
 
@@ -8,8 +8,18 @@ Start with the [download and update instructions](../README.md#updating-an-exist
 
 1. Close the game and [copy the entire profile](moving-saves.md#back-up-the-whole-profile) to a backup folder. Keep the old engine and mod until you have checked your save.
 2. If the old mod is installed, move its **DRAMALESS_SHAPE** folder out of **mods** and keep it with your backup. The launcher can reject a second copy of the same mod. Leave saves and options in place.
-3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.31.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
-4. Confirm that **2.9.31** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+3. Run **gen1recomp.exe**. In **Mods → Import mod .zip**, select **Kanto-Adventure-2.9.32.zip**. Enable Kanto Adventure for Yellow and restart when prompted.
+4. Confirm that **2.9.32** appears, load your usual slot and check your progress before saving. If you roll back, restore the matching profile, mod and engine together.
+
+## 2.9.32 Around Kanto
+
+Follow the water through **Diglett Valley** as the bridge clears. At **Flint Mill**, watch the belt start turning when you open the gates. Head out to **Beacon Reef** to see the ferry return, or follow a lantern upstream at **Maiden’s Peak**.
+
+The dials in **Pokémopolis** cast shadows as they turn. In the **workrooms**, you can see how the medicine, lanterns and woodwork come together.
+
+Look for wet footprints at **A.J.’s yard**, a clue at the **Route 7 picnic** and a gust of wind at **Pidgey Post**. We also updated the practice garden in **Mossgreen**, the walk into **Kanto Masters** and the championship banner in **Laurel Town**.
+
+Classic mode keeps the original sprites.
 
 ## 2.9.31 Porta Vista and Pokémon Land
 
